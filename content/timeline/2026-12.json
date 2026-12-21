@@ -1,0 +1,430 @@
+[
+  {
+    "date": "2026-12-01",
+    "title": "Trump says he no longer seeks a deal",
+    "summary": "Trump said an agreement with Iran was no longer needed. The same day Parliament Speaker Ghalibaf warned that if Iran could not export oil from the Gulf, nobody else would.",
+    "category": "diplomacy",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal"
+      },
+      {
+        "publisher": "CBS News",
+        "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Trump and Eisenkot speak by phone",
+    "summary": "In their first known conversation, the two discussed Iran and the disarming of Hamas. Trump later said they were on the \"same wavelength\" about Iran.",
+    "category": "diplomacy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+      },
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/10/netanyahu-out-eisenkot-in-what-changes-for-iran"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Missile debris hits a Riyadh tower",
+    "summary": "Debris from an intercepted Houthi missile struck an office tower in Riyadh's Al-Olaya district and injured four people, Saudi authorities said.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "CBS News",
+        "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Two US Army captains die in Jordan",
+    "summary": "Capts. Aqeel Mooring and Farrah Sanchez died in a car accident. The Pentagon's count of US deaths across Epic Fury and later operations in the region stands at 25, including noncombat deaths.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "NewsNation via Yahoo News",
+        "url": "https://www.yahoo.com/news/us/articles/data-shows-25-us-members-023852637.html"
+      },
+      {
+        "publisher": "Stars and Stripes",
+        "url": "https://www.stripes.com/theaters/us/2026-12-10/house-passes-war-powers-resolution-23724676.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "title": "US F-16 brought down by another US aircraft",
+    "summary": "An F-16 went down near Hormuz during Iranian drone and missile fire. CENTCOM said on December 6 that a preliminary inquiry blamed \"incorrect targeting by another U.S. aircraft.\" The pilot was rescued by an uncrewed vessel.",
+    "category": "military",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "CBS News",
+        "url": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Qatari gas carrier Umm Slal damaged",
+    "summary": "Shipowner Nakilat said the LNG carrier was hit by an unidentified object in the Gulf without injuries. Qatar condemned Iran for the attack.",
+    "category": "shipping",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Iran closes offices and schools to save energy",
+    "summary": "Government offices, schools and universities closed for a day as gas shortages, war damage and a flu epidemic strained public services.",
+    "category": "humanitarian",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "RFE/RL",
+        "url": "https://www.rferl.org/a/iran-government-closure-energy-shortages/33916368.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Eisenkot replaces Netanyahu",
+    "summary": "The Knesset approved Gadi Eisenkot's government by 58 votes to 50, with 11 abstentions and one member absent. Avigdor Liberman became defense minister and Yair Lapid foreign minister.",
+    "category": "politics",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "title": "IMF puts Iran's seaborne oil exports at zero",
+    "summary": "The fund said shipments had fallen from about 1.8 million barrels a day before the war to 300,000 between May and August and had now effectively stopped.",
+    "category": "economy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Iran International",
+        "url": "https://www.iranintl.com/en/202612105705"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "title": "House votes again to end US involvement",
+    "summary": "The House passed a war powers resolution 213-208, with four Republicans joining Democrats.",
+    "category": "politics",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Stars and Stripes",
+        "url": "https://www.stripes.com/theaters/us/2026-12-10/house-passes-war-powers-resolution-23724676.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Iran reported to reject a humanitarian offer",
+    "summary": "Axios reported that the Revolutionary Guard had turned down a US proposal for Gulf-funded medicine worth $200 million to $300 million, plus gasoline, tied to a 72-hour halt in attacks on ships.",
+    "category": "diplomacy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Iran International",
+        "url": "https://www.iranintl.com/en/202612119561"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Congress funds the government without war limits",
+    "summary": "The Senate voted 82-14 for a stopgap bill running to March 19, without the restrictions on Iran war funding that Democrats had sought.",
+    "category": "politics",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "NIAC Insights",
+        "url": "https://insights.niacouncil.org/p/congress-funds-iran-war-into-2027"
+      },
+      {
+        "publisher": "Al Jazeera via Yahoo News",
+        "url": "https://www.yahoo.com/news/us/articles/long-us-hold-hormuz-iran-103535611.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Two Indian sailors missing after attack off Oman",
+    "summary": "The UAE-flagged MSV Emirates 5 came under attack near Khasab. India said two of its 11 Indian crew were missing.",
+    "category": "shipping",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Deccan Herald",
+        "url": "https://www.deccanherald.com/india/two-indian-seafarers-missing-after-attack-on-uae-ship-off-oman-coast-4254052"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Trump says new strikes are up to Israel",
+    "summary": "Asked about renewed Israeli strikes on Iran, Trump said the decision was \"going to be up to them\" and described Iran as badly weakened.",
+    "category": "diplomacy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Iran International",
+        "url": "https://www.iranintl.com/en/202612140229"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Iran announces orders to break the blockade",
+    "summary": "Security chief Mohsen Rezaei said the armed forces had been told to strike US ships that came closer than a certain distance, with further phases to follow.",
+    "category": "military",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "Reuters via Al-Monitor",
+        "url": "https://www.al-monitor.com/originals/2026/12/iran-issues-orders-aimed-breaking-us-naval-blockade-top-security-official-says"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Tanker attacks reach a wartime high",
+    "summary": "Orbital Risk Intelligence counted seven vessels hit in one day, from Fujairah to Basra. Maritime security sources told Reuters that at least eight tankers were attacked within 24 hours, the most since the war began.",
+    "category": "shipping",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "gCaptain",
+        "url": "https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/"
+      },
+      {
+        "publisher": "investingLive",
+        "url": "https://investinglive.com/commodities/oil-recap-crude-jumps-circa-4-after-at-least-8-tanker-attacks-in-24-hours/"
+      },
+      {
+        "publisher": "The Nation Thailand",
+        "url": "https://www.nationthailand.com/news/world/40074764"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Tanker Lilac struck off Djibouti",
+    "summary": "The chemical tanker Lilac was hit by a projectile and later sank, according to an Indian official. Four crew were reported missing. No group claimed the attack.",
+    "category": "shipping",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "ABC News",
+        "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+      },
+      {
+        "publisher": "Fox News",
+        "url": "https://www.foxnews.com/world/iran-threatens-us-navy-fleet-stark-warning-after-releasing-chilling-gulf-mine-video"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Bush deployment extended a third time",
+    "summary": "The commanding officer of USS George H.W. Bush told families that the carrier's time on station had been extended again. The ship left Norfolk on March 31.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "The War Zone",
+        "url": "https://twz.com/sea/carrier-tracker-december-21-2026-uss-george-h-w-bushs-middle-east-combat-deployment-extended"
+      },
+      {
+        "publisher": "Al Jazeera via Yahoo News",
+        "url": "https://www.yahoo.com/news/us/articles/long-us-hold-hormuz-iran-103535611.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Brent rises about 4 percent",
+    "summary": "Brent closed at $89.66 a barrel after the run of tanker attacks, two days after hitting a four-month low.",
+    "category": "economy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "The Nation Thailand",
+        "url": "https://www.nationthailand.com/news/world/40074764"
+      },
+      {
+        "publisher": "investingLive",
+        "url": "https://investinglive.com/commodities/oil-recap-crude-jumps-circa-4-after-at-least-8-tanker-attacks-in-24-hours/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Iran reports a deep contraction",
+    "summary": "Iran's statistics agency said the economy shrank 10.8 percent year on year between March 21 and September 22.",
+    "category": "economy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Yahoo News",
+        "url": "https://www.yahoo.com/news/world/articles/clashes-strait-hormuz-continue-rubio-141041507.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Houthis claim attacks on Saudi energy sites",
+    "summary": "The group said it had hit refineries, power stations and a gas facility. Saudi authorities reported a fire at a Jazan distribution station and no injuries.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Reuters via Yahoo News",
+        "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-targeted-energy-facilities-191539071.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Rubio says the war is no closer to ending",
+    "summary": "The secretary of state answered \"no\" when asked whether a resolution was nearer. He said energy flows through Hormuz were about 80 percent of their earlier level.",
+    "category": "diplomacy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Asharq Al-Awsat",
+        "url": "https://english.aawsat.com/world/5355107-rubio-us-no-closer-ending-conflict-iran"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "title": "Senate blocks the defense bill over Iran",
+    "summary": "A 56-42 vote fell four short of the 60 needed to advance the $1.15 trillion defense policy bill. Democrats had demanded limits on offensive operations against Iran.",
+    "category": "politics",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Alabama Gazette",
+        "url": "https://www.alabamagazette.com/story/2026/12/16/news/senate-democrats-block-115-trillion-defense-bill-over-iran-war-restrictions-imperiling-65-year-streak/13581.html"
+      },
+      {
+        "publisher": "Democracy Now!",
+        "url": "https://www.democracynow.org/2026/12/21/headlines"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "title": "Car blast near Tehran kills two",
+    "summary": "A vehicle exploded in Safadasht, west of Tehran. Iranian media called it a targeted assassination; the judiciary opened an inquiry and there was no official confirmation.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "title": "Ships hit off Basra and in Hormuz",
+    "summary": "A drone struck the tanker SHT2 near Basra and debris fell on another tanker. Late in the day a bulk carrier and a tanker caught fire in Hormuz after being hit by unidentified projectiles.",
+    "category": "shipping",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Reuters via The Straits Times",
+        "url": "https://www.straitstimes.com/world/middle-east/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports-say-sources"
+      },
+      {
+        "publisher": "Reuters via gCaptain",
+        "url": "https://gcaptain.com/two-vessels-struck-by-projectiles-in-strait-of-hormuz/"
+      },
+      {
+        "publisher": "Iran International",
+        "url": "https://www.iranintl.com/en/202612212278"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Strike in Iraq kills militia commander and Iranians",
+    "summary": "A drone strike on a vehicle in Dhi Qar province killed four people. Reports put the number of Iranians among them at two or three. Axios, citing US officials, said American forces were responsible; Iraq condemned a violation of its sovereignty.",
+    "category": "military",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "Yahoo News",
+        "url": "https://www.yahoo.com/news/us/articles/reports-us-strike-kills-iranian-182635171.html"
+      },
+      {
+        "publisher": "Middle East Eye",
+        "url": "https://middleeasteye.net/news/least-three-iranian-officials-killed-iraq-drone-strike-baghdad-slams-flagrant-violation"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Netanyahu says a planned Iran strike was cancelled",
+    "summary": "Netanyahu accused the new government of halting a strike he ordered on December 9. Eisenkot's party denied it, while Defense Minister Liberman called the order \"manifestly illegal.\"",
+    "category": "politics",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "The Jerusalem Post",
+        "url": "https://www.jpost.com/israel-news/defense-news/article-918885"
+      },
+      {
+        "publisher": "JFeed",
+        "url": "https://www.jfeed.com/news-israel/netanyahu-liberman-iran-strike-order"
+      },
+      {
+        "publisher": "Iran International",
+        "url": "https://www.iranintl.com/en/202612218682"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Another tanker struck as Iran vows to break the blockade",
+    "summary": "UKMTO said a tanker was hit eight nautical miles north of Sohar, Oman, with the crew safe. A Revolutionary Guard spokesman said Iran would soon break the US blockade.",
+    "category": "shipping",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "ABC News",
+        "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+      },
+      {
+        "publisher": "Anadolu via A News",
+        "url": "https://www.anews.com.tr/world/2026/12/21/iran-vows-to-break-us-blockade-in-strait-of-hormuz"
+      }
+    ]
+  }
+]

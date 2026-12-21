@@ -1,0 +1,278 @@
+[
+  {
+    "date": "2026-10-01",
+    "title": "US sends about 9,000 more troops",
+    "summary": "The Theodore Roosevelt carrier strike group and an amphibious group with about 2,000 Marines were reported heading for the Middle East. The carrier arrived in mid-November.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Philadelphia Inquirer",
+        "url": "https://www.inquirer.com/news/nation-world/us-military-troops-middle-east-iran-20261001.html"
+      },
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/16/uss-roosevelt-arrives-in-middle-east-is-the-us-iran-war-about-to-resume"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-05",
+    "title": "Yemen's government launches a counteroffensive",
+    "summary": "Government forces backed by Saudi-led air power said they had retaken Mocha and positions near Bab al-Mandeb. The Houthis denied losing Mocha, and Al Jazeera could not verify the claims.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/10/5/yemen-forces-claim-to-seize-dhubab-sites-near-bab-al-mandeb-from-houthis"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-05",
+    "title": "Turkey and Pakistan agree to deploy forces to Saudi Arabia",
+    "summary": "The two countries and Saudi Arabia activated their mutual defence pact for the first time since signing it on August 7, citing Houthi attacks.",
+    "category": "diplomacy",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/10/5/mecca-alliance-agrees-to-activate-collective-deterrence-measures"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-07",
+    "title": "Tanker attacks hit a weekly record",
+    "summary": "Three maritime security sources told Reuters that at least 12 tankers had been attacked in the Hormuz area in the week to October 5, the most of any week in the war to that point.",
+    "category": "shipping",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Reuters via gCaptain",
+        "url": "https://gcaptain.com/attacks-on-tankers-in-hormuz-hit-highest-of-any-week-since-start-of-iran-war-sources-say/"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-08",
+    "title": "Houthi attack on Riyadh airport kills three",
+    "summary": "Three Saudis were killed, including a pilot for the airline Saudia. The airport reopened the next day.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/10/9/saudi-arabia-reopens-riyadh-airport-after-houthi-attack-kills-three"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-08",
+    "title": "Trump rules out striking Iran before the midterms",
+    "summary": "Trump said the US would not attack Iran at any time before the November 3 elections. He said the naval blockade would stay in full force.",
+    "category": "politics",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "CNN",
+        "url": "https://www.cnn.com/2026/10/08/politics/trump-iran-attack-election"
+      },
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/10/9/trump-says-us-will-not-strike-iran-before-midterm-elections"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-10",
+    "title": "Missile kills 12 at Riyadh airport",
+    "summary": "A strike on King Khalid International Airport killed 12 people and wounded 309, according to the Saudi aviation authority. The Houthis later claimed it.",
+    "category": "military",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/10/11/yemen-fighting-expands-as-houthis-attack-saudi-airport-what-to-know"
+      },
+      {
+        "publisher": "BBC",
+        "url": "https://www.bbc.com/news/articles/cr93znyk44e1o"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-11",
+    "title": "Second strike in two days on Riyadh airport",
+    "summary": "Another attack on the airport killed one person and injured 11, Saudi Arabia said.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/10/12/saudi-arabia-says-1-dead-11-injured-in-latest-attack-on-riyadh-airport"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-11",
+    "title": "Hormuz oil flows fall to 2.9 million barrels in a day",
+    "summary": "Kpler data showed the lowest daily flow of the month so far, down from nearly 20.8 million barrels on October 8.",
+    "category": "shipping",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/10/14/iran-steps-up-hormuz-surveillance-attacks-soar-oil-flows-crash-again"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-14",
+    "title": "Container ship GFS Pride lost in the strait",
+    "summary": "The Singapore-flagged ship sank after being struck the day before; its 21 crew were safe. The Revolutionary Guards blamed a mine, but the maritime risk firm Marisks found no independent evidence of that.",
+    "category": "shipping",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "The National",
+        "url": "https://www.thenationalnews.com/news/gulf/2026/10/15/fire-sinking-and-reported-scramble-for-cargo-what-we-know-about-ship-lost-in-strait-of-hormuz/"
+      },
+      {
+        "publisher": "Jerusalem Post",
+        "url": "https://www.jpost.com/middle-east/article-911694"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-16",
+    "title": "October becomes the worst month yet for ship attacks",
+    "summary": "UK Maritime Trade Operations counted 12 attacks in the week to October 16, and October had already passed every earlier month of the war. Brent touched $110 a barrel.",
+    "category": "shipping",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/10/17/us-and-iran-both-claim-control-of-strait-of-hormuz-amid-attacks-on-vessels"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-16",
+    "title": "US says blockade has stopped $25 billion of Iranian oil",
+    "summary": "US Central Command said the blockade had prevented $25 billion in Iranian oil exports.",
+    "category": "economy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Iran International",
+        "url": "https://www.iranintl.com/en/202610162840"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-19",
+    "title": "Missile strike on Yemeni army camp kills 73",
+    "summary": "Houthi ballistic missiles hit al-Alam camp in Shabwa governorate. Local authorities raised the death toll to 73 the next day.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/10/20/yemens-taiz-faces-deadly-siege-as-shabwah-death-toll-rises"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-20",
+    "title": "UN rights chief warns over fighting around Taiz",
+    "summary": "At least 32 civilians, 14 of them children, had been killed in Taiz governorate since August 1. The World Food Programme said 800,000 people were cut off from aid, most of them in Taiz.",
+    "category": "humanitarian",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/10/20/yemens-taiz-faces-deadly-siege-as-shabwah-death-toll-rises"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-20",
+    "title": "Britain sends Typhoon jets to defend Saudi Arabia",
+    "summary": "The Ministry of Defence said the aircraft would help protect the kingdom from Houthi attacks and would not strike targets in Yemen.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/10/20/yemens-taiz-faces-deadly-siege-as-shabwah-death-toll-rises"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-22",
+    "title": "Tanker spill reaches UAE beaches",
+    "summary": "Oil from the tanker Gem No. 2, hit earlier in the month, washed up on beaches in the United Arab Emirates.",
+    "category": "shipping",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "BBC",
+        "url": "https://www.bbc.com/news/articles/c6rey3n974g5o"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-25",
+    "title": "Vance letter to Iran passed through Qatar",
+    "summary": "A letter from Vice President JD Vance to Iran's security chief, Mohsen Rezaei, was delivered by Qatar. Accounts differ on the exact day.",
+    "category": "diplomacy",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "National Security Journal",
+        "url": "https://nationalsecurityjournal.org/the-trump-administration-just-did-the-unthinkable-they-wrote-a-letter-to-iran-to-try-and-stop-the-war-and-get-a-deal/"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-25",
+    "title": "Riyadh airport partly reopens",
+    "summary": "Some domestic and international flights resumed after the Houthi attacks.",
+    "category": "economy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Middle East Monitor",
+        "url": "https://www.middleeastmonitor.com/20261026-riyadh-airport-partially-resumes-flights-after-houthi-attacks/"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-29",
+    "title": "Limpet mines hit tanker with 27 Indian crew",
+    "summary": "The Louise 1 was damaged in the Strait of Hormuz. India's shipping minister said all 27 Indian seafarers were safe.",
+    "category": "shipping",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Hindustan Times",
+        "url": "https://www.hindustantimes.com/india-news/tanker-hit-by-limpet-mines-in-strait-of-hormuz-shipping-minister-says-all-27-indian-seafarers-safe-101793408331504-amp.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-31",
+    "title": "Iran calls Vance letter positive but plans no meeting",
+    "summary": "Foreign Minister Abbas Araghchi said Iran had studied the letter and had no plans to meet US officials.",
+    "category": "diplomacy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Press TV (Iranian state media)",
+        "url": "https://www.presstv.co.uk/Detail/2026/10/31/779619/iran-has-studied-letter-from-vance-has-no-plans-to-meet-us-officials-araghchi"
+      }
+    ]
+  }
+]

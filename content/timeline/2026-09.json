@@ -1,0 +1,319 @@
+[
+  {
+    "date": "2026-09-01",
+    "title": "US strikes resume after month-long lull",
+    "summary": "The US launched a wave of strikes on Iran, days after the first direct US-Iran exchange in more than a month. The Iranian Red Crescent said four people were killed and 67 injured at a wedding in Kuhestak; US Central Command said it never targets civilians.",
+    "category": "military",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "BBC",
+        "url": "https://www.bbc.com/news/articles/cj06q4ynpmjo"
+      },
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/9/1/us-military-says-launching-new-attacks-on-iran"
+      }
+    ]
+  },
+  {
+    "date": "2026-09-01",
+    "title": "Oil climbs above $92 after two supertankers are hit",
+    "summary": "Brent crude rose above $92 a barrel as the US and Iran traded attacks. The supertankers Sidr and Senegal Prosperity had been struck late on August 31, and nobody claimed responsibility.",
+    "category": "economy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2026/9/1/oil-prices-climb-as-us-iranian-attacks-stoke-fears-of-escalation"
+      },
+      {
+        "publisher": "World Oil",
+        "url": "https://www.worldoil.com/news/2026/9/1/two-oil-tankers-reportedly-struck-as-strait-of-hormuz-hostilities-resume/"
+      }
+    ]
+  },
+  {
+    "date": "2026-09-03",
+    "title": "Hegseth reported to extend Middle East deployments into 2027",
+    "summary": "The Wall Street Journal reported that Defense Secretary Pete Hegseth had moved to extend deployments into 2027. The force in the region was put at about 50,000 troops, with 19 warships including two aircraft carriers.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Iran International",
+        "url": "https://www.iranintl.com/en/202609032035"
+      },
+      {
+        "publisher": "Newser",
+        "url": "https://www.newser.com/story/395816/hegseth-moves-to-stretch-mideast-deployments-into-2027.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-09-03",
+    "title": "Houthis open a ground offensive in western Yemen",
+    "summary": "Fighting between the Houthis and Yemeni government forces killed more than 120 people, sources on both sides told AFP, in some of the worst clashes in years.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "AFP via Al-Monitor",
+        "url": "https://www.al-monitor.com/originals/2026/09/more-120-killed-yemens-worst-clashes-years-sources"
+      }
+    ]
+  },
+  {
+    "date": "2026-09-05",
+    "title": "US hits three Iranian tankers after missiles are fired at warships",
+    "summary": "US forces struck three Iranian oil tankers after Iran's Revolutionary Guards fired ballistic missiles at a US carrier and a destroyer. The US said both ships evaded the missiles.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "NPR",
+        "url": "https://www.npr.org/2026/09/05/nx-s1-5959159/us-iran-warships-targeted"
+      },
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/9/6/us-iran-engaged-in-tanker-war-where-is-the-months-long-conflict-headed"
+      }
+    ]
+  },
+  {
+    "date": "2026-09-08",
+    "title": "Houthi attacks wound 73 in southern Saudi Arabia",
+    "summary": "Missiles and drones hit the Saudi cities of Abha, Jazan, Najran and Khamis Mushait, wounding 73 people and starting fires at oil facilities.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "NPR",
+        "url": "https://www.npr.org/2026/09/08/g-s1-142296/houthi-attacks-saudi-arabia"
+      }
+    ]
+  },
+  {
+    "date": "2026-09-08",
+    "title": "Iran captures a US underwater drone",
+    "summary": "The Revolutionary Guards said they had captured a US 'submarine' near the Strait of Hormuz. It was an uncrewed Anduril Dive-LD drone; the US military said it had malfunctioned and carried no sensitive data.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Naval News",
+        "url": "https://www.navalnews.com/naval-news/2026/09/underwater-drone-captured-by-iran-matches-american-anduril-model/"
+      },
+      {
+        "publisher": "The War Zone",
+        "url": "https://www.twz.com/sea/everything-we-know-about-the-u-s-navys-submersible-drone-iran-just-captured"
+      },
+      {
+        "publisher": "Military.com",
+        "url": "https://www.military.com/iran-seizes-us-underwater-drone-raising-reverse-engineering-risk"
+      }
+    ]
+  },
+  {
+    "date": "2026-09-09",
+    "title": "Tanker war escalates and oil passes $100",
+    "summary": "The US said it had destroyed five Iranian tankers after two attempted attacks on a US warship. Iran said it hit ten ships and fired missiles at a base in Jordan used by US forces, and oil rose above $100 a barrel.",
+    "category": "military",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/9/9/us-destroys-five-iranian-tankers-iran-retaliates-with-attacks-on-jordan-base"
+      },
+      {
+        "publisher": "CBS News",
+        "url": "https://www.cbsnews.com/news/multiple-us-military-aircraft-damaged-iran-strikes-military-base-jordan/"
+      }
+    ]
+  },
+  {
+    "date": "2026-09-10",
+    "title": "Houthis seize the port of Mocha",
+    "summary": "Houthi fighters took Mocha, a government-held port on Yemen's Red Sea coast.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/9/10/yemens-houthis-seize-strategic-red-sea-city-of-mocha"
+      }
+    ]
+  },
+  {
+    "date": "2026-09-11",
+    "title": "Houthis reach the Bab al-Mandeb strait",
+    "summary": "The Houthis took control of Yemen's Red Sea coast, including territory beside the Bab al-Mandeb strait and Perim island.",
+    "category": "military",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/9/11/houthis-take-control-of-yemens-red-sea-coast-key-shipping-route"
+      }
+    ]
+  },
+  {
+    "date": "2026-09-11",
+    "title": "Drone attack shuts Saudi Arabia's East-West pipeline",
+    "summary": "Saudi Arabia closed the pipeline that carries its crude to the Red Sea after a drone attack damaged pumping stations. The line lets Saudi exports bypass the Strait of Hormuz.",
+    "category": "economy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Pipeline Technology Journal",
+        "url": "https://www.pipeline-journal.net/news/saudi-arabia-restarts-east-west-pipeline-resume-exports-days-after-drone-attack"
+      }
+    ]
+  },
+  {
+    "date": "2026-09-15",
+    "title": "House votes 220-204 to end hostilities with Iran",
+    "summary": "The House adopted H.Con.Res. 93, directing the president to end hostilities. Seven Republicans joined Democrats. The Senate rejected the measure in November.",
+    "category": "politics",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "House Clerk",
+        "url": "https://clerk.house.gov/Votes/2026307"
+      },
+      {
+        "publisher": "Washington Examiner",
+        "url": "https://www.washingtonexaminer.com/news/house/4830536/house-passes-iran-war-powers-resolution-trump/"
+      }
+    ]
+  },
+  {
+    "date": "2026-09-15",
+    "title": "Budget office puts the war's cost at about $38 billion",
+    "summary": "The Congressional Budget Office estimated the war had cost about $38 billion and said it was pushing up inflation.",
+    "category": "economy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "NPR",
+        "url": "https://www.npr.org/2026/09/15/nx-s1-5969793/cbo-says-iran-war-diving-up-inflation-puts-price-tag-at-38-billion"
+      }
+    ]
+  },
+  {
+    "date": "2026-09-17",
+    "title": "At least two US drones reported shot down",
+    "summary": "US officials told CBS News that Iran had downed at least two American MQ-1 drones. The Congressional Budget Office has counted at least 24 larger MQ-9s lost in the war.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "CBS News",
+        "url": "https://www.cbsnews.com/news/iran-downed-american-drones-us-officials/"
+      }
+    ]
+  },
+  {
+    "date": "2026-09-21",
+    "title": "Trump reported to have called off strikes on the Houthis",
+    "summary": "The New York Times reported that President Trump ordered preparations for strikes on the Houthis, then cancelled them. Saudi Arabia had asked for US military help.",
+    "category": "politics",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Jerusalem Post, citing the New York Times",
+        "url": "https://www.jpost.com/international/article-909202"
+      },
+      {
+        "publisher": "Irish Times",
+        "url": "https://www.irishtimes.com/world/us/2026/09/21/trump-gets-caught-in-a-dilemma-over-a-saudi-plea-for-military-help/"
+      }
+    ]
+  },
+  {
+    "date": "2026-09-22",
+    "title": "Trump threatens Iran at the UN as envoys meet",
+    "summary": "Trump asked the General Assembly whether he should 'annihilate the Islamic Republic', and most of Iran's delegation walked out. He also said his envoys had met Iranian officials.",
+    "category": "diplomacy",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "PBS NewsHour",
+        "url": "https://www.pbs.org/newshour/world/watch-live-trump-addresses-2026-united-nations-general-assembly"
+      }
+    ]
+  },
+  {
+    "date": "2026-09-22",
+    "title": "Saudi pipeline restarts",
+    "summary": "Saudi Arabia restarted the East-West pipeline, and Brent fell toward $97 a barrel.",
+    "category": "economy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Pipeline Technology Journal",
+        "url": "https://www.pipeline-journal.net/news/saudi-arabia-restarts-east-west-pipeline-resume-exports-days-after-drone-attack"
+      }
+    ]
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Senate war powers measure fails by one vote",
+    "summary": "The Senate rejected H.Con.Res. 89, which the House had passed in July, by 49 to 50.",
+    "category": "politics",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "US Senate",
+        "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00244.htm"
+      },
+      {
+        "publisher": "NPR",
+        "url": "https://www.npr.org/2026/09/24/nx-s1-5980318/senate-iran-war-powers-vote"
+      }
+    ]
+  },
+  {
+    "date": "2026-09-25",
+    "title": "Iran offers a seven-day plan to reopen Hormuz",
+    "summary": "Foreign Minister Abbas Araghchi said Iran had sent the US a plan through Qatar under which normal shipping could return within seven days. It required the US to lift its blockade and waive oil sanctions first.",
+    "category": "diplomacy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "NBC News",
+        "url": "https://www.nbcnews.com/world/iran/iran-says-choice-reopening-hormuz-rests-united-states-offer-rcna599956"
+      },
+      {
+        "publisher": "TRT World",
+        "url": "https://www.trtworld.com/article/f7bad2e39b68"
+      }
+    ]
+  },
+  {
+    "date": "2026-09-25",
+    "title": "Seized Iranian oil heads for the United States",
+    "summary": "Tankers seized by the US earlier in the war were reported on their way to America with about $600 million of oil.",
+    "category": "shipping",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "gCaptain",
+        "url": "https://gcaptain.com/seized-iranian-oil-tankers-head-toward-u-s-with-600-million-cargo/"
+      }
+    ]
+  },
+  {
+    "date": "2026-09-26",
+    "title": "Trump rejects Iran's offer",
+    "summary": "Trump told reporters he had rejected the Iranian proposal. Araghchi said nothing had yet been conveyed through mediators.",
+    "category": "diplomacy",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "NBC News",
+        "url": "https://www.nbcnews.com/world/iran/iran-says-choice-reopening-hormuz-rests-united-states-offer-rcna599956"
+      }
+    ]
+  }
+]

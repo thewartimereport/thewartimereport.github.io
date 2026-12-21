@@ -1,0 +1,388 @@
+[
+  {
+    "date": "2026-04-01",
+    "title": "Iran denies asking for a ceasefire",
+    "summary": "President Trump said Iran's president wanted a ceasefire. Iran's Foreign Ministry spokesman, Esmail Baghaei, called the claim \"false and baseless\", according to Iranian state television.",
+    "category": "diplomacy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "PBS News",
+        "url": "https://www.pbs.org/newshour/world/iran-dismisses-trumps-claim-that-their-president-wants-a-ceasefire-as-baseless"
+      }
+    ]
+  },
+  {
+    "date": "2026-04-02",
+    "title": "Strikes bring down the B1 bridge at Karaj",
+    "summary": "Two strikes hit the unfinished B1 bridge near Tehran, described by Iranian media as the tallest in the Middle East. A provincial official said eight people were killed and 95 wounded. State TV said the second strike came as emergency teams were helping victims of the first.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "AFP via Al-Monitor",
+        "url": "https://www.al-monitor.com/originals/2026/04/trump-announces-destruction-irans-tallest-bridge"
+      }
+    ]
+  },
+  {
+    "date": "2026-04-03",
+    "title": "US F-15E shot down over Iran",
+    "summary": "An F-15E Strike Eagle was shot down over south-western Iran. The pilot was rescued the same day; the weapons officer was stranded in the mountains.",
+    "category": "military",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "BBC",
+        "url": "https://www.bbc.com/news/articles/cx2vpz1kwreo"
+      }
+    ]
+  },
+  {
+    "date": "2026-04-03",
+    "title": "Kuwaiti desalination plant and refinery hit",
+    "summary": "A strike hit a power and desalination plant in Kuwait. Kuwait blamed Iran; the IRGC denied responsibility and blamed Israel. An oil refinery in Kuwait was also hit.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/4/3/kuwait-desalination-plant-oil-refinery-hit-by-missile-and-drone-strikes"
+      }
+    ]
+  },
+  {
+    "date": "2026-04-05",
+    "title": "US special forces recover the missing airman",
+    "summary": "US forces rescued the wounded F-15E weapons officer from inside Iran in an operation that Trump said involved 155 aircraft. Two US transport planes stuck in soft ground were destroyed to keep them out of Iranian hands, US officials said.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "BBC",
+        "url": "https://www.bbc.com/news/articles/cx2vpz1kwreo"
+      }
+    ]
+  },
+  {
+    "date": "2026-04-05",
+    "title": "Missile strike on Haifa apartment building kills four",
+    "summary": "An Iranian ballistic missile hit a residential building in Haifa. Rescuers recovered the last of four bodies, all from one family, the next day.",
+    "category": "humanitarian",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Ynet",
+        "url": "https://www.ynetnews.com/article/hjbmgez3bx"
+      },
+      {
+        "publisher": "Kuwait Times",
+        "url": "https://kuwaittimes.com/article/41970/world/middle-east/rescuers-recover-4-bodies-after-iran-strikes-haifa/"
+      }
+    ]
+  },
+  {
+    "date": "2026-04-06",
+    "title": "At least 34 reported killed as strikes hit homes and Sharif University",
+    "summary": "Iranian officials and media reported at least 34 deaths, including 23 people in Baharestan County, Tehran province. Sharif University of Technology was also hit.",
+    "category": "humanitarian",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/4/6/irans-top-university-bombed-as-us-israel-intensify-attacks-34-killed"
+      }
+    ]
+  },
+  {
+    "date": "2026-04-06",
+    "title": "IRGC intelligence chief killed",
+    "summary": "The Guards said Major General Majid Khademi, head of the IRGC Intelligence Organization, had been killed in a US-Israeli strike.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Iran International",
+        "url": "https://www.iranintl.com/en/202604065252"
+      }
+    ]
+  },
+  {
+    "date": "2026-04-07",
+    "title": "Trump threatens Iran, then announces a two-week ceasefire",
+    "summary": "Hours after warning that \"a whole civilization will die tonight\", Trump said just after 6:30 p.m. Eastern that he would suspend attacks for two weeks if Iran reopened the Strait of Hormuz. Pakistan brokered the pause. Iran's foreign minister said its forces would stop if attacks on Iran stopped.",
+    "category": "diplomacy",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "Roll Call",
+        "url": "https://rollcall.com/2026/04/07/trump-announces-iran-ceasefire-backing-down-on-threat-to-destroy-country/"
+      },
+      {
+        "publisher": "NBC News",
+        "url": "https://www.nbcnews.com/world/iran/live-blog/live-updates-iran-war-trump-deadline-hormuz-infrastructure-ceasefire-rcna267039"
+      }
+    ]
+  },
+  {
+    "date": "2026-04-08",
+    "title": "Ceasefire begins, but Gulf states report attacks",
+    "summary": "The truce took effect on Wednesday, April 8 in the region. Within hours the UAE, Kuwait, Bahrain, Qatar and Saudi Arabia reported missiles or drones. Iranian state TV said the attacks answered the bombing of Iranian oil facilities that day.",
+    "category": "military",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/4/8/uae-kuwait-bahrain-report-attacks-despite-iran-us-ceasefire"
+      },
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/4/12/us-and-iran-fail-to-reach-peace-deal-after-marathon-talks-in-pakistan"
+      }
+    ]
+  },
+  {
+    "date": "2026-04-08",
+    "title": "Israel bombs Lebanon as mediators dispute the truce's scope",
+    "summary": "Pakistan said the ceasefire covered Lebanon; Israel and the US said it did not. Israel said it hit more than 100 Hezbollah targets in 10 minutes. By April 10 Lebanon's Health Ministry put the day's dead at 357 and said the figure was preliminary.",
+    "category": "military",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "AP via KSAT",
+        "url": "https://www.ksat.com/news/world/2026/04/08/israel-strikes-central-beirut-without-warning-after-saying-iran-ceasefire-doesnt-apply-there/"
+      },
+      {
+        "publisher": "Xinhua",
+        "url": "https://english.news.cn/20260411/f0ce947907604ceda578bc0e0dbafe72/c.html"
+      },
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/4/8/netanyahu-says-us-iran-ceasefire-does-not-include-lebanon"
+      }
+    ]
+  },
+  {
+    "date": "2026-04-11",
+    "title": "US destroyers enter the Strait of Hormuz",
+    "summary": "Trump said US forces had begun clearing the strait. Two US destroyers reportedly passed through it. Iran had warned that any US military vessel making the crossing would be attacked.",
+    "category": "shipping",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "The Hindu",
+        "url": "https://www.thehindu.com/news/international/trump-strait-of-hormuz-clearing-empty-tankers-heading-to-us-to-load-up-with-oil-and-gas/article70850847.ece"
+      },
+      {
+        "publisher": "Hindustan Times",
+        "url": "https://www.hindustantimes.com/world-news/us-military-ship-turns-back-from-hormuz-route-after-irans-30-min-warning-101775915292475.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-04-12",
+    "title": "Islamabad talks end without a deal",
+    "summary": "After 21 hours of talks, Vice President JD Vance said Iran had chosen \"not to accept our terms\". It was the highest-level US-Iran meeting since 1979. Iran's nuclear program and control of Hormuz were among the unresolved issues.",
+    "category": "diplomacy",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/4/12/us-and-iran-fail-to-reach-peace-deal-after-marathon-talks-in-pakistan"
+      },
+      {
+        "publisher": "BBC",
+        "url": "https://www.bbc.com/news/articles/c5y7k4y0veyo"
+      }
+    ]
+  },
+  {
+    "date": "2026-04-12",
+    "title": "Trump announces a naval blockade",
+    "summary": "Trump said the Navy would blockade all ships entering or leaving the Strait of Hormuz. US Central Command then set a narrower rule: ships using Iranian ports would be stopped, and other traffic would not be impeded.",
+    "category": "shipping",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "CBS News",
+        "url": "https://www.cbsnews.com/news/trump-strait-of-hormuz-blockade-iran/"
+      },
+      {
+        "publisher": "NPR",
+        "url": "https://www.npr.org/2026/04/12/nx-s1-5782538"
+      }
+    ]
+  },
+  {
+    "date": "2026-04-13",
+    "title": "US blockade of Iranian ports takes effect",
+    "summary": "Enforcement was set to begin at 10 a.m. Eastern (14:00 GMT) against ships of all nations using Iranian ports. Iran's military called it piracy and warned that no Gulf port would be safe if its own were threatened. Oil rose above $100 a barrel.",
+    "category": "shipping",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/4/13/irans-army-says-us-plans-to-blockade-hormuz-amounts-to-piracy"
+      },
+      {
+        "publisher": "BBC",
+        "url": "https://www.bbc.com/news/articles/cdxd074kr8go"
+      }
+    ]
+  },
+  {
+    "date": "2026-04-16",
+    "title": "Israel and Lebanon agree to a 10-day truce",
+    "summary": "Trump said the ceasefire would begin at 5 p.m. Eastern. Netanyahu said Israeli forces would stay in southern Lebanon.",
+    "category": "diplomacy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/4/16/trump-says-israel-and-lebanon-agree-to-temporary-ceasefire"
+      }
+    ]
+  },
+  {
+    "date": "2026-04-17",
+    "title": "Iran declares Hormuz open; US keeps the blockade",
+    "summary": "Foreign Minister Abbas Araghchi said the strait was \"completely open\" to commercial ships on a coordinated route. Oil fell about 12%. Trump said the blockade would remain \"in full force\" until a peace deal.",
+    "category": "shipping",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "NBC News",
+        "url": "https://www.nbcnews.com/world/iran/live-blog/live-updates-israel-lebanon-ceasefire-trump-iran-talks-hormuz-summit-rcna332294"
+      }
+    ]
+  },
+  {
+    "date": "2026-04-17",
+    "title": "Iran's forensics chief puts the death toll above 3,300",
+    "summary": "The official said more than 3,300 people had been killed in Iran since February 28. NBC News also counted more than 2,100 killed in Lebanon, 32 in Gulf states, 23 in Israel and 13 US service members.",
+    "category": "humanitarian",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "NBC News",
+        "url": "https://www.nbcnews.com/world/iran/live-blog/live-updates-israel-lebanon-ceasefire-trump-iran-talks-hormuz-summit-rcna332294"
+      }
+    ]
+  },
+  {
+    "date": "2026-04-18",
+    "title": "Iran closes the strait again",
+    "summary": "Iran's military said Hormuz would stay under tight control until the US lifted its blockade. Gunboats were reported to have fired on a tanker, and India summoned Iran's ambassador over a shooting incident involving two Indian-flagged ships.",
+    "category": "shipping",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/4/18/iran-closes-strait-of-hormuz-again-over-us-blockade-of-its-ports"
+      }
+    ]
+  },
+  {
+    "date": "2026-04-19",
+    "title": "US disables and seizes the cargo ship Touska",
+    "summary": "The destroyer USS Spruance fired into the Iranian-flagged ship's engine room after six hours of warnings, and US Marines boarded it. Iran's military command called it a ceasefire violation.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "The Jerusalem Post",
+        "url": "https://www.jpost.com/middle-east/iran-news/article-893549"
+      },
+      {
+        "publisher": "The Center Square via Yahoo",
+        "url": "https://www.yahoo.com/news/articles/u-continue-blockade-long-takes-124200680.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-04-21",
+    "title": "Trump extends the ceasefire with no end date",
+    "summary": "A day before the truce expired, Trump extended it at Pakistan's request until Iran submitted a proposal and talks were concluded \"one way or the other\". The blockade stayed in place. Araghchi called the blockade an act of war.",
+    "category": "diplomacy",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "AP via KSL",
+        "url": "https://www.ksl.com/article/news/world/trump-says-us-continue-blockade/51591398"
+      },
+      {
+        "publisher": "Iran International",
+        "url": "https://www.iranintl.com/en/202604219560"
+      }
+    ]
+  },
+  {
+    "date": "2026-04-22",
+    "title": "Iran says it seized two container ships",
+    "summary": "The IRGC said it had seized the Epaminondas and the MSC-Francesca in the strait. A third ship, the Euphoria, was also reported fired upon.",
+    "category": "shipping",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "BBC",
+        "url": "https://www.bbc.com/news/articles/cdxd074kr8go"
+      }
+    ]
+  },
+  {
+    "date": "2026-04-23",
+    "title": "Israel-Lebanon truce extended by three weeks",
+    "summary": "Trump announced the extension after hosting both countries' ambassadors at the White House. Hezbollah was not at the talks.",
+    "category": "diplomacy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "SBS News",
+        "url": "https://www.sbs.com.au/news/article/lebanon-israeli-talks-to-resume-following-deadliest-day-since-ceasefire-began/6npk35iv8"
+      },
+      {
+        "publisher": "The Jerusalem Post",
+        "url": "https://www.jpost.com/israel-news/article-894031"
+      }
+    ]
+  },
+  {
+    "date": "2026-04-24",
+    "title": "Pentagon says 34 ships have been turned back",
+    "summary": "General Dan Caine said the blockade applied to ships of any nationality using Iranian ports. He said US forces would also intercept Iranian vessels in the Pacific and Indian oceans.",
+    "category": "shipping",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Marine Insight",
+        "url": "https://www.marineinsight.com/u-s-defense-secretary-says-iran-naval-blockade-is-going-global-34-ships-turned-back/"
+      }
+    ]
+  },
+  {
+    "date": "2026-04-25",
+    "title": "Second round of Islamabad talks falls through",
+    "summary": "Trump cancelled a trip to Pakistan by Steve Witkoff and Jared Kushner minutes after Pakistani officials said Araghchi had left Islamabad. Iran had said no direct meeting was planned.",
+    "category": "diplomacy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "NPR",
+        "url": "https://www.npr.org/2026/04/25/nx-s1-5799372/iran-middle-east-updates"
+      }
+    ]
+  },
+  {
+    "date": "2026-04-30",
+    "title": "Brent touches $126, a four-year high",
+    "summary": "Brent crude briefly reached $126.41 a barrel before falling back to about $116. It had traded near $73 before the war. US gasoline averaged $4.30 a gallon, also a four-year high.",
+    "category": "economy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "CNN",
+        "url": "https://www.cnn.com/2026/04/30/energy/oil-prices-iran-war-wartime-high-blockade-hnk"
+      }
+    ]
+  }
+]

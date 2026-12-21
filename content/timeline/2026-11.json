@@ -1,0 +1,359 @@
+[
+  {
+    "date": "2026-11-02",
+    "title": "US strikes Qeshm Island on election eve",
+    "summary": "US forces carried out limited strikes on Iran's Qeshm Island. Officials called them self-defense after the Revolutionary Guard targeted a US aircraft, and said they did not mark a return to major combat.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "NBC News",
+        "url": "https://www.nbcnews.com/world/iran/us-conducted-defensive-strikes-iranian-targets-strait-hormuz-us-offici-rcna607161"
+      },
+      {
+        "publisher": "BBC News",
+        "url": "https://www.bbc.com/news/articles/cx240mrm3g8vo"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-03",
+    "title": "Democrats win Congress in the midterms",
+    "summary": "Voters handed Democrats control of both chambers from January. Later counts gave the party at least 259 House seats and 56 in the Senate; AP reported that the unpopular war and its economic effects contributed to the Republican losses.",
+    "category": "politics",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "Yahoo News",
+        "url": "https://www.yahoo.com/news/politics/article/final-2026-midterm-election-results-democrats-reach-258-house-seats-their-most-since-1992-as-foxx-concedes-in-north-carolina-what-they-can-and-cant-do-next-182515399.html"
+      },
+      {
+        "publisher": "AP via WBTV",
+        "url": "https://www.wbtv.com/2026/11/20/pentagon-puts-iran-war-cost-483-billion-excluding-base-damage/"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-03",
+    "title": "Mediators keep proposals moving",
+    "summary": "Iran's chief negotiator, Mohammad Bagher Ghalibaf, said the ball was in America's court. Qatar said both sides were reviewing proposals, including an Iranian offer to reopen Hormuz within two days once seven conditions were met.",
+    "category": "diplomacy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "BBC News",
+        "url": "https://www.bbc.com/news/articles/cx240mrm3g8vo"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-07",
+    "title": "CENTCOM creates Task Force Iron Gate",
+    "summary": "US Central Command set up a Tampa-based team of about 20 civilian and military staff to help disrupt Iranian shipments over land borders and the Caspian Sea, extending the pressure of the naval blockade.",
+    "category": "military",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/8/us-launches-task-force-to-disrupt-irans-land-based-supply-routes"
+      },
+      {
+        "publisher": "CBS News",
+        "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-strait-hormuz-persian-gulf/"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-07",
+    "title": "US aircraft disables cargo ship Huda",
+    "summary": "A US military aircraft fired on the stern of the St. Kitts-flagged M/V Huda in the Gulf of Oman. CENTCOM said the ship had visited an Iranian port and ignored warnings.",
+    "category": "shipping",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Marine Insight",
+        "url": "https://www.marineinsight.com/us-disables-cargo-ship-huda-gulf-of-oman-iran-blockade/"
+      },
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/8/us-launches-task-force-to-disrupt-irans-land-based-supply-routes"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-08",
+    "title": "Eisenkot gets the mandate to form a government",
+    "summary": "Israeli President Isaac Herzog formally gave opposition leader Gadi Eisenkot the first chance to build a coalition after the October 27 election left no bloc with a clear majority.",
+    "category": "politics",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "AP via PBS NewsHour",
+        "url": "https://www.pbs.org/newshour/world/israels-president-formally-gives-eisenkot-the-first-chance-to-form-the-next-government"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-10",
+    "title": "US moves aircraft from a second UK base",
+    "summary": "The Wall Street Journal reported that US tankers had been diverted from RAF Mildenhall after a threat from Iran. Bombers had already been withdrawn from RAF Fairford.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/10/us-moves-aircraft-from-second-uk-base-over-threat-from-iran"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-11",
+    "title": "Iran threatens US bases in Europe",
+    "summary": "Security chief Mohsen Rezaei said Iran would not limit itself to nearby bases if the United States attacked again, and that any base used for an attack would become a target.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Iran International",
+        "url": "https://www.iranintl.com/en/202611114265"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-13",
+    "title": "Iran resumes attacks on Bahrain",
+    "summary": "The Revolutionary Guard said it attacked a US early-warning radar in Bahrain. The US military said it intercepted two drones and suffered no damage. AFP described it as the first Iranian attack on a Gulf state since early September.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "The Irish Times",
+        "url": "https://www.irishtimes.com/world/middle-east/2026/11/15/bahrain-intercepts-iranian-aerial-attacks-as-tehran-says-it-attacked-us-base/"
+      },
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/17/kuwait-reports-drone-attacks-as-iran-us-trade-attacks-on-qeshm-and-bahrain"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-15",
+    "title": "Houthis take ground above Bab el-Mandeb",
+    "summary": "Southern Yemeni forces allied with the Saudi-backed government said they were redeploying from the Bab el-Mandeb area toward Aden, leaving the Houthis in control beside the strait.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "The Irish Times",
+        "url": "https://www.irishtimes.com/world/middle-east/2026/11/15/bahrain-intercepts-iranian-aerial-attacks-as-tehran-says-it-attacked-us-base/"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-16",
+    "title": "Third US carrier confirmed in the region",
+    "summary": "CENTCOM confirmed the arrival of USS Theodore Roosevelt, which briefly joined USS George H.W. Bush and USS George Washington.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Antiwar.com",
+        "url": "https://news.antiwar.com/2026/11/16/centcom-confirms-third-us-aircraft-carrier-has-arrived-in-the-middle-east/"
+      },
+      {
+        "publisher": "AP via PBS NewsHour",
+        "url": "https://www.pbs.org/newshour/world/iran-fires-at-u-s-facility-in-bahrain-as-tehran-resumes-strikes-on-arab-neighbors"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-16",
+    "title": "CNN reports intelligence on an alleged Washington plot",
+    "summary": "Seven US officials told CNN that intelligence showed Iran planning for a possible dirty bomb or chemical attack in Washington. The White House said there were no credible threats to the homeland, and one source called the planning a way to create options.",
+    "category": "politics",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "CNN",
+        "url": "https://edition.cnn.com/2026/11/16/politics/us-intelligence-iran-dirty-bomb"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-17",
+    "title": "US and Iran trade strikes over Bahrain and Qeshm",
+    "summary": "After Iranian drones were fired at a US radar in Bahrain, US jets hit what an American official called a missile launch site on Qeshm Island. Iran then targeted Ali Al Salem Air Base in Kuwait early the next day.",
+    "category": "military",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "CNN",
+        "url": "https://www.cnn.com/2026/11/17/politics/us-iran-self-defense-strikes"
+      },
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/17/kuwait-reports-drone-attacks-as-iran-us-trade-attacks-on-qeshm-and-bahrain"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-17",
+    "title": "Adnoc ship hit in Hormuz",
+    "summary": "An Adnoc Logistics and Services ship was attacked in the strait, leaving one crew member missing and 11 injured. The gas tanker Tara Gas was also struck in the same period, with one crew member unaccounted for.",
+    "category": "shipping",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "The National",
+        "url": "https://www.thenationalnews.com/business/energy/2026/11/18/adnoc-ls-ship-attacked-at-strait-of-hormuz-with-one-crew-member-missing/"
+      },
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/17/kuwait-reports-drone-attacks-as-iran-us-trade-attacks-on-qeshm-and-bahrain"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-18",
+    "title": "USS George Washington leaves",
+    "summary": "The Navy confirmed that USS George Washington had left the Middle East after about three months, returning the US carrier presence to two: Bush and Roosevelt.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Task & Purpose via Yahoo News",
+        "url": "https://www.yahoo.com/news/us/articles/uss-george-washington-leaves-middle-123449215.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-19",
+    "title": "Senate rejects a war powers measure",
+    "summary": "The Senate voted 48-51 against a House-passed resolution directing the removal of US forces from hostilities with Iran, its first vote on the war since the midterms.",
+    "category": "politics",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "The Hans India",
+        "url": "https://www.thehansindia.com/news/international/us-senate-rejects-iran-war-powers-bid-in-first-vote-since-midterms-1144337"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-19",
+    "title": "Pentagon puts the war's cost at $48.3 billion",
+    "summary": "A Pentagon budget official gave senators the estimate, current to November 13. It covers operations and replacement of equipment and munitions, but not damage to US bases.",
+    "category": "economy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "AP via WBTV",
+        "url": "https://www.wbtv.com/2026/11/20/pentagon-puts-iran-war-cost-483-billion-excluding-base-damage/"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-19",
+    "title": "Trump puts off a decision on new strikes",
+    "summary": "Trump told Reuters and Axios he would wait until after the start of 2027 to decide whether to resume major strikes on Iran.",
+    "category": "diplomacy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Gulf News",
+        "url": "https://gulfnews.com/world/americas/will-us-strike-iran-again-trump-says-decision-can-wait-until-2027-1.500754568"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-19",
+    "title": "Western powers say inspectors remain shut out",
+    "summary": "France, Germany, Britain and the United States told the IAEA board that the only field verification in Iran since February had been at the Bushehr power plant and that the enriched uranium stockpile could not be verified.",
+    "category": "diplomacy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "US Mission to International Organizations in Vienna",
+        "url": "https://vienna.usmission.gov/joint-statement-agenda-item-3f-iaea-board-of-governors-meeting-november-2026/"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-21",
+    "title": "Fire at Bahraini industrial site",
+    "summary": "Bahrain said an Iranian attack set fire to a civilian industrial facility. The Revolutionary Guard said it had fired missiles and drones at US positions in Riffa and Awali.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/21/bahrain-says-iranian-attack-causes-fire-at-industrial-facility"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-24",
+    "title": "Oil touches a three-month low, then rebounds",
+    "summary": "Brent fell to $88.10 during the session, its lowest since August 27, before settling at $91.40. Expectations of excess supply were weighed against new attacks around Hormuz.",
+    "category": "economy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "The Globe and Mail",
+        "url": "https://www.theglobeandmail.com/investing/article-oil-touches-three-month-lows-as-rising-supply-offsets-hormuz-threat/"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-26",
+    "title": "Two Italian technicians killed in Kuwait",
+    "summary": "Two Rheinmetall Italia technicians were killed by falling shrapnel when drones were intercepted over an air-defense site. Kuwait and Italy blamed Iran, which denied involvement and called the attack a false flag.",
+    "category": "humanitarian",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/27/italians-killed-in-kuwait-why-is-iran-denying-responsibility"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "title": "US destroys a mine-laying drone boat",
+    "summary": "CENTCOM said an American aircraft destroyed an uncrewed boat launched by the Revolutionary Guard to lay mines in Hormuz.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Stars and Stripes",
+        "url": "https://www.stripes.com/theaters/middle_east/2026-11-29/us-destroys-iranian-drone-laying-mines-hormuz-23617665.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Iran says its two-day Hormuz offer stands",
+    "summary": "Foreign Minister Abbas Araghchi said Iran could still reopen the strait within two days if Washington met its terms.",
+    "category": "diplomacy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Trump urges a pause for Israel's transition",
+    "summary": "Trump told Axios that \"you have to find out who the government is\" before launching a strike on Iran.",
+    "category": "politics",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "World Israel News",
+        "url": "https://worldisraelnews.com/trump-axed-plan-to-topple-iranian-regime-after-eisenkot-opposed-immediate-strikes-report/"
+      }
+    ]
+  }
+]

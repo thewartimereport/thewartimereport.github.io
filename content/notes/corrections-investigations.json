@@ -1,0 +1,146 @@
+[
+  {
+    "page": "investigations/insider-trading.html",
+    "was": "Headline and text said someone placed a $1.5 billion bet on Polymarket before Trump paused energy strikes.",
+    "now": "The $1.5 billion was the reported notional value of S&P 500 futures bought on a regulated market, alongside $192 million of oil futures sold. It was not a Polymarket bet, a stake or a profit.",
+    "source": "https://www.aol.com/articles/white-house-accused-mind-blowing-121955938.html"
+  },
+  {
+    "page": "investigations/insider-trading.html",
+    "was": "Quoted Senator Chris Murphy as saying \"Someone made $1.5 billion on Polymarket by betting on Trump's decision...\", on the Senate floor on March 24.",
+    "now": "Quotation withdrawn: we found no source for it. Murphy shared a post about S&P 500 futures on social media on March 23 and called the trade corruption; he did not mention Polymarket in the post quoted.",
+    "source": "https://www.aol.com/articles/white-house-accused-mind-blowing-121955938.html"
+  },
+  {
+    "page": "investigations/insider-trading.html",
+    "was": "Said the $1.5 billion figure came from visible blockchain transactions on the Polygon network.",
+    "now": "Removed. The figure came from the market-data account Unusual Whales and concerned stock index futures.",
+    "source": "https://www.aol.com/articles/white-house-accused-mind-blowing-121955938.html"
+  },
+  {
+    "page": "investigations/insider-trading.html",
+    "was": "Said the BETS OFF Act was introduced directly in response to the $1.5 billion trade.",
+    "now": "The bill was unveiled on March 17, six days before the March 23 trades, after earlier Polymarket bets on Iran and Venezuela.",
+    "source": "https://www.murphy.senate.gov/newsroom/press-releases/murphy-casar-introduce-bicameral-bill-to-ban-prediction-markets-on-government-actions-war-and-events-ripe-for-rigging"
+  },
+  {
+    "page": "investigations/insider-trading.html",
+    "was": "Called the trades the largest insider trading operation in modern history.",
+    "now": "Removed. Authorities are investigating at least four sets of oil trades worth over $2.6 billion; no trader has been identified and reports say the data do not prove inside information was used.",
+    "source": "https://abcnews.com/US/doj-probing-26-billion-oil-trades-related-iran/story?id=132738007"
+  },
+  {
+    "page": "investigations/insider-trading.html",
+    "was": "Said betting on war decisions might be entirely legal because no rule or enforcement mechanism covered it.",
+    "now": "Too sweeping. A March White House memo called use of nonpublic information on prediction markets a criminal offense, and a soldier was convicted of wire fraud on December 18 over Polymarket bets on Venezuela.",
+    "source": "https://www.cbsnews.com/news/betting-on-iran-war-insider-trading-concerns-prediction-markets-60-minutes/"
+  },
+  {
+    "page": "investigations/insider-trading.html",
+    "was": "Said Trump's 'take the oil' remark, published March 30, confirmed on the record a link between the war and the trades.",
+    "now": "Removed. Trump made the remark in an interview reported on March 29; it is not evidence about any trade.",
+    "source": "https://www.nbcnews.com/politics/donald-trump/trump-says-preference-take-oil-iran-rcna265747"
+  },
+  {
+    "page": "investigations/who-benefits.html",
+    "was": "Said at least 19 members of Congress bought defence shares between Election Day 2024 and the June 2025/February 2026 strikes.",
+    "now": "The report was published in June 2025 and covers disclosed household purchases before the June 2025 strikes only.",
+    "source": "https://readsludge.com/2025/06/24/members-of-congress-bought-defense-stocks-then-watched-them-rise-as-the-bombs-dropped/"
+  },
+  {
+    "page": "investigations/who-benefits.html",
+    "was": "Presented Rep. Rob Bresnahan's Lockheed purchase as made on May 15, 2025, without his response.",
+    "now": "May 15 is when the trade was reported. His office says an adviser trades without his involvement. Responses from other named members have also been added.",
+    "source": "https://www.the-independent.com/news/world/americas/us-politics/congress-iran-stock-trading-defense-b2776998.html"
+  },
+  {
+    "page": "investigations/who-benefits.html",
+    "was": "Described Marjorie Taylor Greene as a sitting member of Congress.",
+    "now": "She announced in November 2025 that she would leave Congress on January 5, 2026, before the war.",
+    "source": "https://19thnews.org/2025/11/marjorie-taylor-greene-resign/"
+  },
+  {
+    "page": "investigations/who-benefits.html",
+    "was": "Said congressional purchases in spring 2025 aligned precisely with military planning for the Iran strikes.",
+    "now": "Removed. The reports contain no evidence that any member used confidential information.",
+    "source": "https://www.the-independent.com/news/world/americas/us-politics/congress-iran-stock-trading-defense-b2776998.html"
+  },
+  {
+    "page": "investigations/who-benefits.html",
+    "was": "Said Lockheed had gained 40% and Northrop 46%, and that the top three contractors gained $25-30 billion in a day.",
+    "now": "Removed: the page cited does not support these figures. One-day gains on March 2 were 6% for Northrop, 4.7% for RTX and 3.3% for Lockheed, and all three closed below pre-war prices on September 30.",
+    "source": "https://govfacts.org/policy-security/military/defense-budget-spending/defense-stocks-surged-after-the-iran-strikes-heres-exactly-who-gained/"
+  },
+  {
+    "page": "investigations/who-benefits.html",
+    "was": "Said RTX had 'conveniently pre-signed' a missile deal.",
+    "now": "RTX announced production agreements on February 4, before the war. Nothing shows it knew a war was coming; the insinuation has been removed.",
+    "source": "https://govfacts.org/policy-security/military/defense-budget-spending/defense-stocks-surged-after-the-iran-strikes-heres-exactly-who-gained/"
+  },
+  {
+    "page": "investigations/who-benefits.html",
+    "was": "Quoted Gabbard and Ratcliffe as testifying that they saw 'no change in Iran's missile capabilities'.",
+    "now": "Quotation withdrawn: we could not find it. Ratcliffe said Iran 'posed an immediate threat at this time'; Gabbard's prepared remarks said there had been no effort to rebuild the nuclear programme.",
+    "source": "https://rollcall.com/2026/03/18/threats-hearing-leaves-unanswered-questions-on-iran-war/"
+  },
+  {
+    "page": "investigations/who-benefits.html",
+    "was": "Said Russia was earning an estimated 510 million euros a day because of the war.",
+    "now": "Replaced. CREA estimates that higher prices after the strikes added about 41 billion euros to seaborne export revenue from March to November 2026.",
+    "source": "https://energyandcleanair.org/november-2026-monthly-analysis-of-russian-fossil-fuel-exports-and-sanctions/"
+  },
+  {
+    "page": "investigations/who-benefits.html",
+    "was": "Suggested Defense Secretary Hegseth saw energy disruption as strategically useful for domestic producers.",
+    "now": "Removed as unsupported inference. The current page reports company profits only.",
+    "source": "https://www.kristv.com/politics/economy/big-oils-profits-soar-as-iran-war-keeps-drivers-paying-more-at-the-pump"
+  },
+  {
+    "page": "investigations/who-benefits.html and investigations/hidden-files.html",
+    "was": "Quoted Epstein as predicting that Trump would 'bomb Iran' as a 'large diversion' if 'cornered like a rat'.",
+    "now": "Phrases from separate messages had been joined together. They are now quoted separately and described as a private citizen's speculation.",
+    "source": "https://www.ibtimes.co.uk/epstein-imessages-trump-military-speculation-1782286"
+  },
+  {
+    "page": "investigations/who-benefits.html",
+    "was": "Credited a Newsweek/Telegraph poll with finding that a majority of Americans linked the war to the Epstein files.",
+    "now": "The poll was by Data for Progress for Drop Site News and Zeteo: 52% of 1,272 likely voters said Trump was at least partly so motivated.",
+    "source": "https://www.newsweek.com/epstein-files-linked-to-donald-trumps-iran-war-most-voters-say-11663251"
+  },
+  {
+    "page": "investigations/hidden-files.html",
+    "was": "Said the released Epstein files total over 6 million pages.",
+    "now": "About 3 million of roughly 6 million pages were being made public, according to the Justice Department in January.",
+    "source": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+  },
+  {
+    "page": "investigations/hidden-files.html",
+    "was": "Repeated one man's allegation that Netanyahu was using Epstein material as blackmail, and his claim about weapons transfers.",
+    "now": "Withdrawn. The claims had a single source and no corroboration. Euronews found no direct evidence in the files that Epstein worked for a foreign government.",
+    "source": "https://www.euronews.com/my-europe/2026/03/03/do-the-epstein-files-show-he-was-working-for-russia-or-another-intelligence-agency"
+  },
+  {
+    "page": "investigations/hidden-files.html",
+    "was": "Said key figures in the current war have documented connections to Epstein's network, citing Ehud Barak.",
+    "now": "Removed. Barak led Israel from 1999 to 2001, faces no accusation of wrongdoing and says he saw nothing improper.",
+    "source": "https://www.cbc.ca/news/world/epstein-files-barak-ruemmler-salayem-9.7088603"
+  },
+  {
+    "page": "investigations/hidden-files.html",
+    "was": "Listed intelligence and philanthropic insinuations about Les Wexner and Yoni Koren.",
+    "now": "Removed as not relevant to the war and not evidence of wrongdoing. Whether Epstein was an intelligence asset cannot be established from the files.",
+    "source": "https://www.aljazeera.com/news/2026/2/9/what-were-jeffrey-epsteins-links-to-israel"
+  },
+  {
+    "page": "investigations/hidden-files.html",
+    "was": "Dated the survivors' lawsuit to March 27.",
+    "now": "It was filed on Thursday, March 26.",
+    "source": "https://www.cbsnews.com/news/epstein-survivors-sue-trump-administration-google-release-personal-information/"
+  },
+  {
+    "page": "investigations/hidden-files.html",
+    "was": "Said 37 pages of interview records were missing because of the way the government handled them, citing Wikipedia.",
+    "now": "Now attributed: a journalist counted at least 37 pages missing on March 6. A judge ordered the FBI's handwritten notes published in November; we could not confirm that this has happened.",
+    "source": "https://www.ibtimes.co.uk/judge-doj-release-fbi-notes-trump-epstein-allegations-1831800"
+  }
+]

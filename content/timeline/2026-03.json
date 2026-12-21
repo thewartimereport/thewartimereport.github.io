@@ -1,0 +1,456 @@
+[
+  {
+    "date": "2026-03-01",
+    "title": "Drone attack in Kuwait kills six US soldiers",
+    "summary": "An Iranian drone hit an operations centre at Port Shuaiba. The six were the first Americans confirmed killed in the war.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "CNN",
+        "url": "https://www.cnn.com/2026/03/02/politics/six-soldiers-killed-in-iranian-strike-kuwait"
+      },
+      {
+        "publisher": "CBS News",
+        "url": "https://www.cbsnews.com/news/strike-in-kuwait-that-killed-6-us-service-member-more-severe/"
+      }
+    ]
+  },
+  {
+    "date": "2026-03-01",
+    "title": "Amazon data centres hit in the Gulf",
+    "summary": "Drone strikes damaged Amazon Web Services sites in the United Arab Emirates and Bahrain and caused a long outage for banks and other customers.",
+    "category": "economy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/technology/amazon-drone-strikes-damaged-aws-data-centers-in-middle-east/"
+      }
+    ]
+  },
+  {
+    "date": "2026-03-02",
+    "title": "Hezbollah enters the war and Israel bombs Beirut",
+    "summary": "Hezbollah fired on Israel, which answered with strikes across Lebanon. Lebanese authorities reported 52 people killed that day.",
+    "category": "military",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "BBC",
+        "url": "https://www.bbc.com/news/articles/c5y4v8g13wxo"
+      }
+    ]
+  },
+  {
+    "date": "2026-03-02",
+    "title": "Kuwait shoots down three US jets by mistake",
+    "summary": "Kuwaiti air defences brought down three American F-15E fighters. All six crew members survived.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Air & Space Forces Magazine",
+        "url": "https://www.airandspaceforces.com/f-15e-fighters-downed-over-kuwait-iran/"
+      },
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/3/3/what-we-know-on-day-four-of-us-israeli-attacks-on-iran"
+      }
+    ]
+  },
+  {
+    "date": "2026-03-02",
+    "title": "Iran declares the Strait of Hormuz closed",
+    "summary": "The Revolutionary Guard threatened to set fire to ships that tried to pass. Traffic through the strait came to a near standstill within days.",
+    "category": "shipping",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/3/3/what-we-know-on-day-four-of-us-israeli-attacks-on-iran"
+      },
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/3/5/iran-war-what-is-happening-on-day-six-of-us-israel-attacks"
+      }
+    ]
+  },
+  {
+    "date": "2026-03-04",
+    "title": "US submarine sinks the frigate Iris Dena",
+    "summary": "The Iranian warship was torpedoed off the south coast of Sri Lanka, far outside the main theatre of war.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/3/5/iran-war-what-is-happening-on-day-six-of-us-israel-attacks"
+      }
+    ]
+  },
+  {
+    "date": "2026-03-04",
+    "title": "Senate rejects a limit on the war",
+    "summary": "Senators voted 53-47 against a resolution that would have required the president to seek approval from Congress. The House rejected a similar measure by 219-212 the next day.",
+    "category": "politics",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/3/5/iran-war-what-is-happening-on-day-six-of-us-israel-attacks"
+      },
+      {
+        "publisher": "CNN",
+        "url": "https://www.cnn.com/2026/03/05/politics/house-vote-war-powers-iran-vis"
+      }
+    ]
+  },
+  {
+    "date": "2026-03-06",
+    "title": "Trump demands \"unconditional surrender\"",
+    "summary": "The president said there would be no deal with Iran without it. Iran's foreign minister had said a day earlier that the country was ready for a ground invasion.",
+    "category": "diplomacy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "The War Zone",
+        "url": "https://www.twz.com/news-features/trump-demands-unconditional-surrender-iran-says-bring-on-the-ground-invasion"
+      }
+    ]
+  },
+  {
+    "date": "2026-03-08",
+    "title": "Mojtaba Khamenei named supreme leader",
+    "summary": "The Assembly of Experts chose the second son of Ali Khamenei to succeed his father.",
+    "category": "politics",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/3/9/iran-war-what-is-happening-on-day-10-of-us-israel-attacks"
+      },
+      {
+        "publisher": "BBC",
+        "url": "https://www.bbc.com/news/articles/cdxg599655vo"
+      }
+    ]
+  },
+  {
+    "date": "2026-03-09",
+    "title": "Oil spikes to $119.50 a barrel",
+    "summary": "Brent crude reached the figure during trading before falling back. Trump said the war would end \"pretty quickly\".",
+    "category": "economy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/3/9/iran-war-what-is-happening-on-day-10-of-us-israel-attacks"
+      },
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/3/10/iran-war-what-is-happening-on-day-11-of-us-israel-attacks"
+      }
+    ]
+  },
+  {
+    "date": "2026-03-10",
+    "title": "US strikes 16 Iranian minelayers",
+    "summary": "Central Command said it hit the vessels near the Strait of Hormuz. US media reported that Iran had begun laying mines there.",
+    "category": "shipping",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "BBC",
+        "url": "https://www.bbc.com/news/articles/cgrzken84q5o"
+      }
+    ]
+  },
+  {
+    "date": "2026-03-11",
+    "title": "Record release of oil reserves agreed",
+    "summary": "International Energy Agency members agreed to release 400 million barrels, including 172 million from the United States.",
+    "category": "economy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/3/12/iran-war-what-is-happening-on-day-13-of-us-israel-attacks"
+      }
+    ]
+  },
+  {
+    "date": "2026-03-11",
+    "title": "Security Council condemns Iran's attacks on its neighbours",
+    "summary": "Resolution 2817 passed by 13 votes to none. China and Russia abstained.",
+    "category": "diplomacy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "United Nations",
+        "url": "https://press.un.org/en/2026/sc16315.doc.htm"
+      }
+    ]
+  },
+  {
+    "date": "2026-03-12",
+    "title": "New supreme leader vows to keep Hormuz closed",
+    "summary": "Mojtaba Khamenei's first statement was read out on state television. He did not appear in person.",
+    "category": "politics",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "BBC",
+        "url": "https://www.bbc.com/news/articles/cdxg599655vo"
+      }
+    ]
+  },
+  {
+    "date": "2026-03-12",
+    "title": "US tanker aircraft crashes in Iraq",
+    "summary": "All six crew of a KC-135 died in the west of the country. Central Command said neither hostile nor friendly fire was the cause.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/3/13/iran-war-what-is-happening-on-day-14-of-us-israel-attacks"
+      }
+    ]
+  },
+  {
+    "date": "2026-03-13",
+    "title": "US bombs military sites on Kharg Island",
+    "summary": "Trump said he had spared the oil terminals, which handle about 90% of Iran's crude exports. Brent settled at $103.14, a second straight close above $100.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/3/14/iran-war-what-is-happening-on-day-15-of-us-israel-attacks"
+      },
+      {
+        "publisher": "World Oil",
+        "url": "https://www.worldoil.com/news/2026/3/13/brent-crude-settles-above-100-for-second-straight-session/"
+      }
+    ]
+  },
+  {
+    "date": "2026-03-16",
+    "title": "Israel announces ground operations in Lebanon",
+    "summary": "The military described them as \"limited and targeted\". More than a million people in the country had been displaced by March 18.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/3/16/israeli-military-launches-limited-ground-operations-in-southern-lebanon"
+      },
+      {
+        "publisher": "BBC",
+        "url": "https://www.bbc.com/news/articles/c93j37egjdeo"
+      }
+    ]
+  },
+  {
+    "date": "2026-03-16",
+    "title": "Drone attack halts flights at Dubai airport",
+    "summary": "A drone set fire to a fuel tank near the airport. Another attack hit the oil zone at Fujairah.",
+    "category": "shipping",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "BBC",
+        "url": "https://www.bbc.com/news/articles/crl4gxgkkylo"
+      }
+    ]
+  },
+  {
+    "date": "2026-03-17",
+    "title": "Israel kills Ali Larijani",
+    "summary": "The secretary of Iran's Supreme National Security Council died in an air strike. Basij commander Gholamreza Soleimani was also killed.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "BBC",
+        "url": "https://www.bbc.com/news/articles/c24deezq6meo"
+      },
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/3/17/israel-says-it-has-killed-ali-larijani-irans-top-security-official"
+      }
+    ]
+  },
+  {
+    "date": "2026-03-18",
+    "title": "Israel strikes South Pars and Iran hits Ras Laffan",
+    "summary": "Iran fired missiles at Qatar's main gas export plant after Israel attacked the Iranian side of the gas field the two countries share. Oil rose to nearly $110 a barrel.",
+    "category": "economy",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "BBC",
+        "url": "https://www.bbc.com/news/articles/c93j37egjdeo"
+      },
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/3/19/iran-war-what-is-happening-on-day-20-of-us-israel-attacks"
+      }
+    ]
+  },
+  {
+    "date": "2026-03-19",
+    "title": "Qatar says 17% of its LNG output is lost",
+    "summary": "QatarEnergy said repairs could take up to five years.",
+    "category": "economy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/3/20/iran-war-what-is-happening-on-day-21-of-us-israel-attacks"
+      }
+    ]
+  },
+  {
+    "date": "2026-03-20",
+    "title": "Missiles fired at Diego Garcia",
+    "summary": "US media reported that two ballistic missiles had been launched at the US-UK base overnight. Neither reached it. Iran later denied responsibility.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "BBC",
+        "url": "https://www.bbc.com/news/articles/c5yljdgwppzo"
+      },
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/3/23/iran-denies-targeting-us-uk-diego-garcia-airbase-claims-false-flag-attack"
+      }
+    ]
+  },
+  {
+    "date": "2026-03-21",
+    "title": "Iranian missiles wound 180 in Dimona and Arad",
+    "summary": "Two missiles got through Israeli air defences in the south of the country. Iran said it was responding to an attack on its Natanz nuclear site.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "BBC",
+        "url": "https://www.bbc.com/news/articles/c9qdvnv13qdo"
+      },
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/3/22/iran-war-whats-happening-on-day-23-of-us-israel-attacks"
+      }
+    ]
+  },
+  {
+    "date": "2026-03-21",
+    "title": "Trump gives Iran 48 hours to reopen Hormuz",
+    "summary": "He threatened to strike Iranian power plants if the strait stayed closed.",
+    "category": "diplomacy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/3/22/iran-war-whats-happening-on-day-23-of-us-israel-attacks"
+      }
+    ]
+  },
+  {
+    "date": "2026-03-23",
+    "title": "Trump postpones power plant strikes",
+    "summary": "The president put off the attacks for five days and cited talks with Iran, which Tehran denied were taking place. Brent fell to around $104 from above $114 earlier in the day.",
+    "category": "diplomacy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "CNN",
+        "url": "https://www.cnn.com/2026/03/23/business/oil-prices-energy-shock-1970s-intl"
+      },
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/3/23/iran-war-whats-happening-on-day-24-of-us-israel-attacks"
+      }
+    ]
+  },
+  {
+    "date": "2026-03-25",
+    "title": "Iran dismisses a 15-point US peace plan",
+    "summary": "Tehran confirmed it had received the proposal. An Iranian diplomatic source called it \"extremely maximalist and unreasonable\".",
+    "category": "diplomacy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/3/25/us-israel-war-on-iran-whats-happening-on-day-26-of-attacks"
+      }
+    ]
+  },
+  {
+    "date": "2026-03-26",
+    "title": "Israel kills Iran's navy chief",
+    "summary": "Israel said Alireza Tangsiri of the Revolutionary Guard had overseen the Hormuz blockade. The Guard confirmed his death days later. Trump moved the power plant deadline to April 6.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "BBC",
+        "url": "https://www.bbc.com/news/articles/cy81p99x07no"
+      },
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/3/31/iran-war-what-is-happening-on-day-32-of-us-israel-attacks"
+      },
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/3/27/us-israel-war-on-iran-whats-happening-on-day-28-of-attacks-2"
+      }
+    ]
+  },
+  {
+    "date": "2026-03-28",
+    "title": "The Houthis enter the war",
+    "summary": "The Yemeni group fired missiles at Israel for the first time since the war began.",
+    "category": "military",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/3/29/as-war-on-iran-enters-second-month-yemens-houthis-open-new-front"
+      }
+    ]
+  },
+  {
+    "date": "2026-03-30",
+    "title": "Third UN peacekeeper killed in Lebanon in two days",
+    "summary": "Two Indonesian soldiers died when an explosion hit their convoy. A third had been killed the day before.",
+    "category": "humanitarian",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "UN News",
+        "url": "https://news.un.org/en/story/2026/03/1167222"
+      },
+      {
+        "publisher": "BBC",
+        "url": "https://www.bbc.com/news/articles/c4gd20evgp0o"
+      }
+    ]
+  },
+  {
+    "date": "2026-03-31",
+    "title": "Brent posts its biggest monthly gain on record",
+    "summary": "The expiring May contract settled at $118.35 a barrel, up about 63% in March.",
+    "category": "economy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Argaam",
+        "url": "https://www.argaam.com/en/article/articledetail/id/1892220"
+      }
+    ]
+  }
+]

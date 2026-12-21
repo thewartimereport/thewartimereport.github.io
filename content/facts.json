@@ -1,0 +1,30 @@
+[
+ {
+  "value": "25",
+  "label": "US service members dead",
+  "detail": "All causes, Pentagon count reported December 18.",
+  "source": "NewsNation",
+  "url": "https://www.yahoo.com/news/us/articles/data-shows-25-us-members-023852637.html"
+ },
+ {
+  "value": "13 ships",
+  "label": "attacked in one week",
+  "detail": "December 14 to 20, a record for the war.",
+  "source": "BBC Verify",
+  "url": "https://www.dailymirror.lk/international/Hormuz-ship-attacks-reach-new-weekly-record/107-357829"
+ },
+ {
+  "value": "174 ships",
+  "label": "turned back by the US blockade",
+  "detail": "Since July 14, by CENTCOM's count on December 20.",
+  "source": "Iran International",
+  "url": "https://www.iranintl.com/en/202612212278"
+ },
+ {
+  "value": "$90.61",
+  "label": "a barrel of Brent crude",
+  "detail": "December 21 settlement.",
+  "source": "Investrade",
+  "url": "https://investrade.com/market-review-december-21-2026/"
+ }
+]

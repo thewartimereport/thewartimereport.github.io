@@ -1,0 +1,330 @@
+[
+  {
+    "date": "2026-06-01",
+    "title": "Iran suspends talks over Israel's Lebanon offensive",
+    "summary": "Iranian state media said Tehran was suspending negotiations with Washington as Israel threatened a Hezbollah stronghold in Beirut. A regional source told CNN hours later that the talks were back on track.",
+    "category": "diplomacy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "CNN",
+        "url": "https://www.cnn.com/2026/06/01/world/live-news/iran-trump-lebanon-war-news"
+      }
+    ]
+  },
+  {
+    "date": "2026-06-03",
+    "title": "Drones hit Kuwait airport, killing one",
+    "summary": "Kuwait said Iranian drones struck the passenger terminal at its international airport. India said one of its citizens was killed, and Kuwait's Health Ministry said at least 63 people were wounded.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "The National",
+        "url": "https://www.thenationalnews.com/news/gulf/2026/06/03/fresh-iran-strikes-on-bahrain-and-kuwait-test-failing-talks/"
+      },
+      {
+        "publisher": "UPI via Yahoo News",
+        "url": "https://www.yahoo.com/news/world/articles/iranian-strikes-shut-kuwait-airport-105158141.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-06-03",
+    "title": "House votes to end the war",
+    "summary": "The House passed a war powers resolution directing the president to end hostilities with Iran, 215 to 208. Four Republicans joined the Democrats. The vote was largely symbolic.",
+    "category": "politics",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "NPR",
+        "url": "https://www.npr.org/2026/06/03/nx-s1-5845102/house-iran-war-powers-vote"
+      },
+      {
+        "publisher": "Roll Call",
+        "url": "https://rollcall.com/2026/06/23/senate-joins-house-in-calling-for-stop-to-us-war-on-iran/"
+      }
+    ]
+  },
+  {
+    "date": "2026-06-07",
+    "title": "Iran fires missiles at Israel",
+    "summary": "Iran launched its first attack on Israel in several weeks after Israeli strikes on Beirut's southern suburbs. Israel answered with strikes on Iranian air defences and the Mahshahr petrochemical complex.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/6/8/israel-and-iran-exchange-attacks-as-ceasefire-falters"
+      },
+      {
+        "publisher": "CNN",
+        "url": "https://www.cnn.com/2026/06/07/world/live-news/iran-war-trump-israel-lebanon"
+      }
+    ]
+  },
+  {
+    "date": "2026-06-08",
+    "title": "Israel and Iran halt their attacks",
+    "summary": "Both sides stopped firing after what Al Jazeera described as their first exchange of strikes since the April ceasefire. Israel said it acted at President Trump's request and would keep fighting in Lebanon.",
+    "category": "diplomacy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/6/8/israel-and-iran-exchange-attacks-as-ceasefire-falters"
+      },
+      {
+        "publisher": "CNN",
+        "url": "https://www.cnn.com/2026/06/07/world/live-news/iran-war-trump-israel-lebanon"
+      }
+    ]
+  },
+  {
+    "date": "2026-06-08",
+    "title": "US Apache goes down near Hormuz",
+    "summary": "An Army Apache helicopter went down off Oman. Trump said Iran had shot it down, and officials told CBS an Iranian drone was responsible. An unmanned boat rescued both crew members.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "CBS News",
+        "url": "https://www.cbsnews.com/news/us-apache-helicopter-crash-strait-of-hormuz-first-sea-drone-rescue/"
+      },
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/6/9/trump-says-iran-shot-down-us-helicopters-over-hormuz-vows-to-respond"
+      }
+    ]
+  },
+  {
+    "date": "2026-06-09",
+    "title": "US strikes Iran over the helicopter",
+    "summary": "US Central Command launched what it called self-defence strikes. Iranian state media reported explosions on Qeshm Island and in Sirik, Jask and Bandar Abbas.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/6/9/trump-says-iran-shot-down-us-helicopters-over-hormuz-vows-to-respond"
+      },
+      {
+        "publisher": "CBS News",
+        "url": "https://www.cbsnews.com/news/us-apache-helicopter-crash-strait-of-hormuz-first-sea-drone-rescue/"
+      }
+    ]
+  },
+  {
+    "date": "2026-06-10",
+    "title": "Second US wave as Iran hits back",
+    "summary": "Iran said it had attacked US forces in Bahrain, Kuwait and Jordan. The US struck Iran for a second straight day, and the Revolutionary Guards then declared the Strait of Hormuz closed to all vessels. Central Command said ships were still moving.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/6/10/iran-strikes-bahrain-and-jordan-in-retaliation-for-us-attacks-in-hormuz"
+      },
+      {
+        "publisher": "CNN",
+        "url": "https://edition.cnn.com/2026/06/09/world/live-news/iran-war-trump-israel"
+      }
+    ]
+  },
+  {
+    "date": "2026-06-10",
+    "title": "US strike on tanker kills three Indian sailors",
+    "summary": "US aircraft fired into the engine room of the tanker Settebello in the Gulf of Oman, accusing it of breaching the blockade. Three crew died and 21 were rescued. The operator denied any link to Iran and said it received no warning.",
+    "category": "shipping",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "BBC",
+        "url": "https://www.bbc.com/news/articles/cy73dr081p8o"
+      }
+    ]
+  },
+  {
+    "date": "2026-06-14",
+    "title": "US and Iran announce a deal",
+    "summary": "Pakistan announced the agreement and Trump confirmed it, saying he had authorised an end to the naval blockade. It came on a day when Israel struck Beirut's southern suburbs.",
+    "category": "diplomacy",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "AP via PBS News",
+        "url": "https://www.pbs.org/newshour/world/deal-is-reached-to-end-iran-war-and-trump-orders-stop-to-us-naval-blockade"
+      },
+      {
+        "publisher": "NBC News",
+        "url": "https://www.nbcnews.com/world/iran/us-iran-deal-expected-reopen-strait-hormuz-signed-days-both-sides-say-rcna349916"
+      }
+    ]
+  },
+  {
+    "date": "2026-06-17",
+    "title": "Trump and Pezeshkian sign the Islamabad Memorandum",
+    "summary": "The presidents signed the 14-point memorandum remotely, Trump during a dinner at Versailles. It declared an end to military operations and set 60 days to negotiate a final deal.",
+    "category": "diplomacy",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "BBC",
+        "url": "https://www.bbc.com/news/videos/crm03y1xx2no"
+      },
+      {
+        "publisher": "Shafaq News",
+        "url": "https://shafaq.com/en/Middle-East/US-Iran-sign-remote-memorandum-to-end-war"
+      },
+      {
+        "publisher": "Foreign Policy",
+        "url": "https://foreignpolicy.com/2026/06/17/trump-us-iran-memorandum-of-understanding-mou-deal-read-full-text/"
+      }
+    ]
+  },
+  {
+    "date": "2026-06-18",
+    "title": "US lifts the naval blockade",
+    "summary": "Central Command said all blockade enforcement had ceased, though its ships would stay in the area. Iran said ships could pass without fees for 60 days but had to submit requests to a new government body.",
+    "category": "shipping",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/6/18/us-military-says-it-has-lifted-naval-blockade-of-iranian-ports"
+      },
+      {
+        "publisher": "NPR",
+        "url": "https://www.npr.org/2026/06/18/nx-s1-5863517/trump-iran-deal-blockade-strait-hormuz"
+      }
+    ]
+  },
+  {
+    "date": "2026-06-20",
+    "title": "Iran's military declares Hormuz closed again",
+    "summary": "The military command cited Israeli strikes in Lebanon as a US breach of the memorandum. Iran's foreign ministry had denied any closure hours earlier, and US officials said traffic was still moving.",
+    "category": "shipping",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Newsweek",
+        "url": "https://www.newsweek.com/iran-army-strait-of-hormuz-closed-vance-open-mou-trump-deal-breach-12098993"
+      },
+      {
+        "publisher": "RFE/RL",
+        "url": "https://www.rferl.org/a/iran-lebanon-israel-war-us-agreement-pressure/33785116.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-06-21",
+    "title": "First talks under the memorandum",
+    "summary": "US and Iranian delegations met at Burgenstock in Switzerland with Qatar and Pakistan mediating. They agreed a 60-day roadmap, a direct communication channel and a cell to monitor the truce in Lebanon.",
+    "category": "diplomacy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "India Today",
+        "url": "https://www.indiatoday.in/world/story/us-iran-talks-islamabad-mou-60-day-roadmap-burgenstock-switzerland-2931374-2026-06-22"
+      }
+    ]
+  },
+  {
+    "date": "2026-06-23",
+    "title": "Senate adopts the House resolution",
+    "summary": "The Senate voted 50 to 48 for the nonbinding concurrent resolution, the first time Congress had adopted an Iran war powers measure. The White House said it had \"no significance\".",
+    "category": "politics",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "Roll Call",
+        "url": "https://rollcall.com/2026/06/23/senate-joins-house-in-calling-for-stop-to-us-war-on-iran/"
+      },
+      {
+        "publisher": "ABC News",
+        "url": "https://abcnews.com/Politics/senate-house-pass-war-powers-resolution-1st-time/story?id=134145998"
+      }
+    ]
+  },
+  {
+    "date": "2026-06-24",
+    "title": "Senate blocks a binding resolution",
+    "summary": "A separate joint resolution by Senator Tim Kaine failed 47 to 50, with one senator voting present. Republicans Bill Cassidy and Rand Paul shifted after a heated lunch with Trump.",
+    "category": "politics",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "NBC News",
+        "url": "https://www.nbcnews.com/politics/congress/senate-republicans-reject-war-powers-resolution-trump-cassidy-clash-rcna351703"
+      },
+      {
+        "publisher": "ABC News",
+        "url": "https://abcnews.com/Politics/reversal-senate-votes-block-war-powers-resolution-delivering/story?id=134193814"
+      }
+    ]
+  },
+  {
+    "date": "2026-06-26",
+    "title": "US strikes Iran after drone attack on ship",
+    "summary": "The US struck targets around Sirik after a drone hit the container ship Ever Lovely. Trump called the drone attack a \"foolish violation\" of the memorandum. Iran hit US military installations in the region.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/6/27/us-launches-second-night-of-strikes-against-iran-after-ship-struck-by-drone"
+      }
+    ]
+  },
+  {
+    "date": "2026-06-26",
+    "title": "Israel and Lebanon sign a framework agreement",
+    "summary": "The US-mediated accord links Israeli withdrawal to Hezbollah's disarmament. Hezbollah leader Naim Qassem rejected it the next day.",
+    "category": "diplomacy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/6/27/hezbollah-rejects-israel-lebanon-agreement-as-israeli-attacks-hit-south"
+      },
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/6/28/iran-war-day-121-iran-attacks-bahrain-kuwait-as-us-strikes-near-hormuz"
+      }
+    ]
+  },
+  {
+    "date": "2026-06-27",
+    "title": "Second night of US strikes",
+    "summary": "Central Command said it struck again after a drone hit the tanker Kiku. Iran then said it had fired missiles and drones at US bases in Kuwait and Bahrain.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/6/27/us-launches-second-night-of-strikes-against-iran-after-ship-struck-by-drone"
+      },
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/6/28/iran-war-day-121-iran-attacks-bahrain-kuwait-as-us-strikes-near-hormuz"
+      }
+    ]
+  },
+  {
+    "date": "2026-06-28",
+    "title": "Both sides agree to stand down",
+    "summary": "A US official said the two sides would halt strikes for now and meet in Doha over the Hormuz dispute. A planned military hotline was reported to be still not working.",
+    "category": "diplomacy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Xinhua",
+        "url": "https://english.news.cn/20260629/2afd4ba1a55640c395772a205232f74b/c.html"
+      },
+      {
+        "publisher": "Outlook India",
+        "url": "https://www.outlookindia.com/international/us-and-iran-agree-to-pause-attacks-ahead-of-emergency-doha-talks-on-strait-of-hormuz-dispute"
+      }
+    ]
+  }
+]

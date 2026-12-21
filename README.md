@@ -1,75 +1,38 @@
-# 🔴 The Wartime Report
+# The Wartime Report
 
-**Open source. Unbiased. Independent.**
+Source of [thewartimereport.com](https://thewartimereport.com), a sourced record of the 2026 Iran war.
 
-Daily briefings on the 2026 Iran War — military updates, economic impact, and international reactions, documented from Day 1.
+## How it works
 
-🌐 **Live site:** [thewartimereport.com](https://thewartimereport.com)
+All text lives in `content/`. A small Python program with no dependencies turns it into the website, and GitHub Pages serves the `main` branch. **Do not edit the generated HTML**; the next build overwrites it.
 
-## What is this?
+| Path | What it is |
+| --- | --- |
+| `content/timeline/` | Events by month (JSON), each with a source |
+| `content/reports/` | Daily reports from Day 297 on (Markdown) |
+| `content/legacy/` | Reports for Days 1 to 36, as corrected in December 2026 |
+| `content/articles/` | Analysis, investigations and monthly chapters |
+| `content/markets/` | Short market notes |
+| `content/pages/` | About, corrections and the introduction |
+| `content/facts.json` | Key figures on the home page |
+| `content/site.json` | War phases, chart labels, redirects, withdrawn reports |
+| `data/markets/` | Oil, fuel and market series from FRED |
+| `tools/` | Builder, checks and publishing script |
 
-The Wartime Report is an open-source, independently produced daily news briefing covering the US-Israel-Iran conflict that began on February 28, 2026.
+`content/README.md` describes the file formats and the sourcing rules.
 
-We aggregate and cross-reference reporting from major international outlets — Reuters, AP, BBC, CNN, Al Jazeera, and more — to provide a single, comprehensive source of truth.
+## Commands
 
-**Everything is public. Every source is cited. Every report is verifiable.**
-
-## Why open source?
-
-Because trust in media is at an all-time low. We believe:
-
-- 🔍 **Transparency builds trust** — you can read our sources, verify our claims, and see our methodology
-- 🤝 **Community improves quality** — open an issue if you spot an error, submit a PR to improve coverage
-- 🌍 **Information should be free** — especially during wartime, when accurate reporting saves lives
-- 📊 **No hidden agenda** — our code, our data, our editorial decisions are all in the open
-
-## Structure
-
-```
-├── index.html          # Homepage
-├── timeline.html       # Day-by-day timeline
-├── economic.html       # Economic impact tracker
-├── about.html          # About the project
-├── style.css           # Dark newspaper-style theme
-├── reports/
-│   ├── day-1.html      # Feb 28 — Operation Epic Fury begins
-│   ├── day-2.html      # Mar 1 — Dubai airport struck
-│   ├── ...
-│   └── day-23.html     # Mar 22 — Latest report
-├── research/
-│   └── timeline-raw.md # Sourced research notes
-└── scripts/
-    └── update-news.sh  # Auto-update script
+```bash
+python3 tools/build.py              # build the site
+python3 tools/check.py              # check content, HTML and internal links
+python3 tools/check.py --links-all  # also open every source link
+python3 -m http.server              # preview at http://localhost:8000
+tools/publish.sh "message"          # build, check, commit and publish
 ```
 
-## Sources
+`publish.sh` stops without publishing if any check fails.
 
-We cross-reference reporting from:
-- **Wire services:** Reuters, Associated Press (AP)
-- **International:** BBC, Al Jazeera, DW
-- **US:** CNN, NYT, Washington Post, NPR, CBS, PBS
-- **Analysis:** Britannica, AJC, Council on Foreign Relations, CSIS, ISW
-- **Regional:** The Jerusalem Post, Times of Israel, Tehran Times
-- **Specialty:** Stars and Stripes, Foreign Affairs, Politico
+## Corrections
 
-## Contributing
-
-Found an error? Have a source we missed? Want to improve coverage?
-
-1. **Open an issue** — flag errors, suggest sources, request coverage
-2. **Submit a PR** — fix factual errors, improve writing, add missing details
-3. **Share** — the more eyes on this, the better the reporting gets
-
-## License
-
-This project is open source under the [MIT License](LICENSE). Reports are compiled from publicly available sources with attribution.
-
-## Contact
-
-- **Website:** [thewartimereport.com](https://thewartimereport.com)
-- **Email:** thewartimereport@gmail.com
-- **GitHub:** [github.com/thewartimereport](https://github.com/thewartimereport)
-
----
-
-*War doesn't wait. Neither do we.*
+If you find an error, please [open an issue](https://github.com/thewartimereport/thewartimereport.github.io/issues). Past corrections are listed on the [corrections page](https://thewartimereport.com/pages/corrections.html).
