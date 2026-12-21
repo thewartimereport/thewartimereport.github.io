@@ -25,8 +25,8 @@ python3 tools/build.py
 python3 tools/check.py ${NEW:+--links "$NEW"}
 
 git add -A -- "${IN[@]}" "${OUT[@]}"
-git diff --cached --quiet && { echo "nothing to publish"; exit 0; }
-git commit -q -m "$MSG"
+git diff --cached --quiet || git commit -q -m "$MSG"
+[ "$(git rev-parse HEAD)" != "$(git rev-parse origin/main)" ] || { echo "nothing to publish"; exit 0; }
 git push -q origin staging
 git push -q origin staging:main
 echo "PUBLISHED $(git rev-parse --short HEAD): $MSG"
