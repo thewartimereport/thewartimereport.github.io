@@ -329,8 +329,8 @@
     "major": false,
     "sources": [
       {
-        "publisher": "Alabama Gazette",
-        "url": "https://www.alabamagazette.com/story/2026/12/16/news/senate-democrats-block-115-trillion-defense-bill-over-iran-war-restrictions-imperiling-65-year-streak/13581.html"
+        "publisher": "The Hill",
+        "url": "https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/"
       },
       {
         "publisher": "Democracy Now!",
@@ -369,6 +369,40 @@
       {
         "publisher": "Iran International",
         "url": "https://www.iranintl.com/en/202612212278"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "title": "Strike on Jazan port kills a worker",
+    "summary": "A projectile hit a pier at the Saudi port, killing a Filipino worker and injuring two others, the energy ministry said. The Saudi-led coalition blamed the Houthis. Reports differ on whether it was hit on December 20 or 21.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "The Express Tribune",
+        "url": "https://tribune.com.pk/story/2646651/houthis-attack-port-facility-in-saudi-arabias-jazan-province-coalition"
+      },
+      {
+        "publisher": "Gulf News",
+        "url": "https://gulfnews.com/world/gulf/saudi/filipino-worker-killed-two-injured-in-attack-on-saudi-arabias-jazan-port-1.500791234"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "title": "Iran orders a third shutdown this month",
+    "summary": "The cabinet ordered government offices closed nationwide on December 22 to save energy. An interior ministry spokesman put the gas shortfall at about 130 million cubic metres a day.",
+    "category": "humanitarian",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "The National",
+        "url": "https://www.thenationalnews.com/news/gulf/2026/12/21/iran-shuts-government-offices-again-as-war-hit-energy-supplies-come-under-strain/"
+      },
+      {
+        "publisher": "Newsmax via Yahoo News",
+        "url": "https://www.yahoo.com/news/world/articles/iran-orders-govt-shutdown-energy-011825457.html"
       }
     ]
   },
@@ -424,6 +458,19 @@
       {
         "publisher": "Anadolu via A News",
         "url": "https://www.anews.com.tr/world/2026/12/21/iran-vows-to-break-us-blockade-in-strait-of-hormuz"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Sirens sound across Kuwait",
+    "summary": "Kuwait's army said it was responding to hostile drone and missile threats. Initial reports did not say who was responsible or whether there was damage.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Reuters via Yahoo News",
+        "url": "https://www.yahoo.com/news/articles/kuwaits-army-says-responding-hostile-220642398.html"
       }
     ]
   }
