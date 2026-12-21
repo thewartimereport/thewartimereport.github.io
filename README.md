@@ -14,7 +14,7 @@ All text lives in `content/`. A small Python program with no dependencies turns 
 | `content/articles/` | Analysis, investigations and monthly chapters |
 | `content/markets/` | Short market notes |
 | `content/pages/` | About, corrections and the introduction |
-| `content/facts.json` | Key figures on the home page |
+| `content/facts.json` | Key figures on the Start here page |
 | `content/site.json` | War phases, chart labels, redirects, withdrawn reports |
 | `data/markets/` | Oil, fuel and market series from FRED |
 | `tools/` | Builder, checks and publishing script |

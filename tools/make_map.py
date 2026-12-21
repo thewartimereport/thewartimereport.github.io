@@ -76,7 +76,7 @@ for f in json.load(open(src / "ne_10m_admin_0_boundary_lines_land.geojson"))["fe
 d = "".join(land)
 o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {WIDTH} {HEIGHT}" role="img" aria-labelledby="mt">'
      '<title id="mt">Map of the Persian Gulf, the Strait of Hormuz and the Gulf of Oman, with principal ports and islands</title>'
-     '<style>text{font-family:Archivo,Arial,sans-serif;fill:#1b2a38}.w{font-family:"STIX Two Text",Georgia,serif;font-style:italic;fill:#2b6186}'
+     '<style>text{font-family:Archivo,Arial,sans-serif;fill:#1b2a38}.w{font-weight:500;fill:#2b6186}'
      '.c{font-size:21px;font-weight:600;letter-spacing:.26em;fill:#6d5f35}.p{font-size:16px;font-weight:500;paint-order:stroke;stroke:#fff;stroke-opacity:.75;stroke-width:4px}'
      '.g{font-size:11px;fill:#5d7484}.k{fill:#a3195b;font-weight:600}</style>',
      f'<rect width="{WIDTH}" height="{HEIGHT}" fill="#f7fafb"/>']
@@ -94,7 +94,7 @@ for lon in range(48, 62, 2):
     o.append(f'<text class="g" x="{pt(lon,25)[0]+5:.1f}" y="{HEIGHT-9}">{lon}°E</text>')
 for lat in range(24, 31, 2):
     o.append(f'<text class="g" x="8" y="{pt(50,lat)[1]-6:.1f}">{lat}°N</text>')
-for t, lon, lat, rot, size in (("Persian Gulf", 51.0, 27.05, 38, 38), ("Gulf of Oman", 58.55, 24.75, 24, 32)):
+for t, lon, lat, rot, size in (("Persian Gulf", 51.0, 27.05, 38, 32), ("Gulf of Oman", 58.55, 24.75, 24, 26)):
     x, y = pt(lon, lat)
     o.append(f'<text class="w" x="{x:.0f}" y="{y:.0f}" font-size="{size}" text-anchor="middle" transform="rotate({rot} {x:.0f} {y:.0f})">{t}</text>')
 for t, lon, lat in (("IRAN", 55.2, 29.3), ("SAUDI ARABIA", 48.9, 24.3), ("UAE", 54.6, 23.3), ("OMAN", 57.3, 22.75), ("QATAR", 51.18, 25.55), ("IRAQ", 47.25, 30.45)):
@@ -110,7 +110,7 @@ for t, lon, lat, a, dx, dy in PLACES:
 x, y = pt(56.45, 26.57)
 o.append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="27" fill="none" stroke="#a3195b" stroke-width="2.2" stroke-dasharray="6 5"/>'
          f'<path d="M{x+20:.0f} {y-19:.0f}L{x+88:.0f} {y-78:.0f}" stroke="#a3195b" stroke-width="1.6"/>'
-         f'<text class="w k" x="{x+94:.0f}" y="{y-80:.0f}" font-size="27" style="fill:#a3195b">Strait of Hormuz</text>')
+         f'<text class="w k" x="{x+94:.0f}" y="{y-80:.0f}" font-size="24" style="fill:#a3195b">Strait of Hormuz</text>')
 o.append("</svg>")
 out = pathlib.Path(__file__).resolve().parent.parent / "assets/map/gulf.svg"
 out.write_text("".join(o))

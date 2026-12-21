@@ -14,7 +14,7 @@ DAY1 = dt.date(2026, 2, 28)
 E = html.escape
 Q = '"'
 cfg = json.loads((C / "site.json").read_text())
-NAV = [("/", "Home"), ("/pages/start-here.html", "Start here"), ("/reports/", "Daily reports"), ("/pages/timeline.html", "Timeline"),
+NAV = [("/pages/start-here.html", "Start here"), ("/reports/", "Daily reports"), ("/pages/timeline.html", "Timeline"),
        ("/analysis/", "Analysis"), ("/economics/", "Economy"), ("/investigations/", "Investigations"), ("/pages/about.html", "About")]
 KIND = {"chapter": "Month by month", "analysis": "Analysis", "explainer": "Explainer", "investigation": "Investigation"}
 cfg["facts"] = json.loads((C / "facts.json").read_text())
@@ -114,7 +114,7 @@ def page(url, title, body, desc, *, kind="page", date=None, updated=None, index=
 {'' if index else '<meta name="robots" content="noindex">'}
 <link rel="canonical" href="{canon}">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<link rel="preload" href="/assets/fonts/stix-two-text.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/style.css">
 <link rel="alternate" type="application/rss+xml" title="{cfg['name']}" href="/feed.xml">
 <meta property="og:type" content="{'article' if date else 'website'}">
@@ -335,6 +335,11 @@ def hubs():
          "Brent crude, US gasoline, the S&P 500 and the VIX since the 2026 Iran war began, from official data.", kind="economics", current="/economics/", wide=True)
 
 
+def facts_html():
+    rows = "".join(f'<li><b>{E(x["value"])}</b><span>{E(x["label"])}</span><small>{E(x["detail"])} <a href="{E(x["url"])}" rel="noopener">{E(x["source"])}</a></small></li>' for x in cfg["facts"])
+    return f'<section class="facts" aria-label="Key figures"><ul>{rows}</ul></section>'
+
+
 def static_pages():
     sub = {"{{day}}": str(NOW), "{{date}}": long(TODAY), "{{events}}": str(len(timeline)), "{{withdrawn}}": str(len(cfg["withdrawn"]))}
     for f in sorted((C / "pages").glob("*.md")):
@@ -353,24 +358,19 @@ def static_pages():
                 rows = "".join(f'<tr><td>{E(cut(c["was"]))}</td><td>{E(cut(c["now"]))}' + (f' <a href="{E(c["source"])}" rel="noopener">Source</a>' if str(c.get("source", "")).startswith("http") else "") + "</td></tr>" for c in groups[k])
                 tail += (f'<details class="corr"><summary>{E(label)} <span>{len(groups[k])} change{"s" if len(groups[k]) > 1 else ""}</span></summary><p><a href="/{E(k)}">Open the corrected page</a></p>'
                          f'<div class="table-wrap"><table><thead><tr><th scope="col">What it said</th><th scope="col">Now</th></tr></thead><tbody>{rows}</tbody></table></div></details>')
-        page(f"/pages/{f.stem}.html", meta["title"], f'<article class="story"><header><h1>{E(meta["title"])}</h1><p class="stand">{E(meta["description"])}</p></header>{strip_svg() if f.stem == "start-here" else ""}<div class="prose">{h}{tail}</div></article>', meta["description"], text=h)
+        page(f"/pages/{f.stem}.html", meta["title"], f'<article class="story"><header><h1>{E(meta["title"])}</h1><p class="stand">{E(meta["description"])}</p></header>{strip_svg() + facts_html() if f.stem == "start-here" else ""}<div class="prose">{h}{tail}</div></article>', meta["description"], text=h)
 
 
 def home():
     lead = next(a for a in analysis if a["slug"] == cfg["lead"])
     r = reports[LATEST]
-    facts = "".join(f'<li><b>{E(x["value"])}</b><span>{E(x["label"])}</span><small>{E(x["detail"])} <a href="{E(x["url"])}" rel="noopener">{E(x["source"])}</a></small></li>' for x in cfg["facts"])
+    picks = [a for k in cfg["home"] for a in analysis if a["slug"] == k]
     body = f'''<h1 class="sr">The Wartime Report: the 2026 Iran war, day {NOW}</h1>
-{strip_svg()}
-<section class="hero"><div class="hero-t"><p class="label">Where things stand</p><h2><a href="{url_of(lead)}">{E(lead["title"])}</a></h2><p class="stand">{E(lead["description"])}</p><p class="acts"><a class="btn" href="{url_of(lead)}">Read the analysis</a><a href="/pages/start-here.html">New here? Start with the basics</a></p></div>
-<figure class="hero-m">{(ROOT / "assets/map/gulf.svg").read_text()}<figcaption>Coastline: Natural Earth. Water shading is decorative.</figcaption></figure></section>
-<section class="facts" aria-label="Key figures"><ul>{facts}</ul></section>
-<div class="cols"><section><h2>Latest report</h2>{card(f"/reports/day-{LATEST}.html", f"Day {LATEST}, {tm(day_date(LATEST))}", r["title"], r["description"], f'{r["mins"]} min read', "lead")}<h2>Explaining the war</h2><div class="stack">{"".join(art_card(a) for a in analysis if a is not lead)}</div></section>
-<section><h2>Latest events</h2><ol class="tl compact">{"".join(tl_item(e) for e in list(reversed(timeline))[:12])}</ol><p><a href="/pages/timeline.html">Full timeline, {len(timeline)} events</a></p></section></div>
-<section>{brent()}</section>
-<section><h2>The war, month by month</h2><ol class="months">{"".join(f'<li><a href="{url_of(c)}"><b>{month_name(c["month"])}</b><span>{E(c["title"])}</span></a></li>' for c in chapters)}</ol></section>
-<section><h2>Investigations</h2><div class="grid">{"".join(art_card(a) for a in invest)}</div></section>
-<p class="note">On December 21, 2026 we withdrew {len(cfg["withdrawn"])} daily reports that did not meet our sourcing standard and rebuilt the site. <a href="/pages/corrections.html">Read the full correction</a>.</p>
+<section class="hero"><div class="hero-t"><h2><a href="{url_of(lead)}">{E(lead["title"])}</a></h2><p class="stand">{E(lead["description"])}</p><p class="acts"><a class="btn" href="{url_of(lead)}">Read where things stand</a><a href="/pages/start-here.html">New here? Start with the basics</a></p></div>
+<figure class="hero-m">{(ROOT / "assets/map/gulf.svg").read_text()}</figure></section>
+<div class="cols"><section><h2>Latest report</h2>{card(f"/reports/day-{LATEST}.html", f"Day {LATEST}, {tm(day_date(LATEST))}", r["title"], r["description"], "", "lead")}<p class="more"><a href="/reports/">All daily reports</a></p></section>
+<section><h2>Latest events</h2><ul class="mini">{"".join(f'<li>{tm(e["d"], short)}<a href="/reports/day-{day_no(e["d"])}.html">{E(e["title"])}</a></li>' for e in list(reversed(timeline))[:5])}</ul><p class="more"><a href="/pages/timeline.html">Full timeline</a></p></section></div>
+<section><h2>Understand the war</h2><div class="grid">{"".join(card(url_of(a), KIND[a["kind"]], a["title"], a["description"]) for a in picks)}</div><p class="more"><a href="/analysis/">All analysis</a></p></section>
 {SIGNUP}'''
     page("/", cfg["name"], body, "An independent, sourced record of the 2026 Iran war: daily reports, a full timeline, analysis and economic data.", wide=True, text="Home")
 
