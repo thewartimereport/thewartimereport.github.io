@@ -473,5 +473,86 @@
         "url": "https://www.yahoo.com/news/articles/kuwaits-army-says-responding-hostile-220642398.html"
       }
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Tanker hit by two projectiles off Al-Faw",
+    "summary": "UKMTO said a tanker was struck on its starboard side 32 nautical miles off Al-Faw, Iraq, without casualties. The next day Iraq reported a tanker targeted at Basra port; it was unclear whether this was the same attack.",
+    "category": "shipping",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Arab News",
+        "url": "https://www.arabnews.com/middle-east/lng-tanker-struck-by-unknown-projectile-off-uaes-khor-fakkan-ukmto-says-3017360"
+      },
+      {
+        "publisher": "Anadolu",
+        "url": "https://www.aa.com.tr/en/middle-east/oil-tanker-hit-by-unidentified-projectile-at-iraq-s-basra-port/4167021"
+      },
+      {
+        "publisher": "Iran International",
+        "url": "https://www.iranintl.com/en/liveblog/202612126297"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "title": "UN food agency warns of famine in Taiz",
+    "summary": "The World Food Programme said the Yemeni governorate could face famine between February and May if the siege continues. Severe food deprivation affected 43 percent of households there in October.",
+    "category": "humanitarian",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera via Yahoo News",
+        "url": "https://www.yahoo.com/news/world/articles/saudi-led-coalition-strikes-houthi-090735942.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Iran claims missile attack on Kuwait airbase",
+    "summary": "The Revolutionary Guard said it had fired at a US Patriot site at Ali Al Salem airbase in the overnight attack, citing a failed US attack near Jask. Kuwait condemned Iran and did not immediately report injuries or damage.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military"
+      },
+      {
+        "publisher": "News of Bahrain",
+        "url": "https://www.newsofbahrain.com/en/article/kuwait-intercepts-missile-attack-as-iran-claims-strike-on-us-patriot-system"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "title": "LNG tanker struck off Khor Fakkan",
+    "summary": "UKMTO said a projectile hit the gas carrier seven nautical miles southeast of the UAE port and started a fire, which was put out. All crew were accounted for.",
+    "category": "shipping",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Arab News",
+        "url": "https://www.arabnews.com/middle-east/lng-tanker-struck-by-unknown-projectile-off-uaes-khor-fakkan-ukmto-says-3017360"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Iran's security chief threatens revenge",
+    "summary": "Mohsen Rezaei said \"painful revenge\" awaited those behind recent assassinations, without naming a country. Iran's foreign ministry blamed the United States for the December 21 strike in Iraq.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Middle East Monitor",
+        "url": "https://www.middleeastmonitor.com/20261222-iran-threatens-painful-revenge-against-enemies-over-assassinations"
+      },
+      {
+        "publisher": "AFP via The Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog_entry/tehran-says-us-behind-terrorist-attack-that-killed-3-iranians-in-iraq/"
+      }
+    ]
   }
 ]
