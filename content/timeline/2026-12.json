@@ -554,5 +554,142 @@
         "url": "https://www.timesofisrael.com/liveblog_entry/tehran-says-us-behind-terrorist-attack-that-killed-3-iranians-in-iraq/"
       }
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Second gas carrier and a cargo ship hit",
+    "summary": "The LNG carrier Al Shamal was damaged by an unidentified object in the Gulf, its Qatari co-owner said. UKMTO said a cargo ship was also struck near Khor Fakkan. No injuries were reported in either case.",
+    "category": "shipping",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Bloomberg via gCaptain",
+        "url": "https://gcaptain.com/two-lng-tanker-attacks-near-hormuz-jolt-european-gas-market/"
+      },
+      {
+        "publisher": "SAFETY4SEA",
+        "url": "https://safety4sea.com/lng-tanker-and-cargo-ship-struck-near-khor-fakkan"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "title": "US disables cargo ship Ken G",
+    "summary": "CENTCOM said an aircraft struck the Panama-flagged ship in the Gulf of Oman, disabling its propulsion without harming the crew. It was the eighth vessel disabled under the blockade since July.",
+    "category": "shipping",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "gCaptain",
+        "url": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Strike on a Sanaa camp reported to kill 17",
+    "summary": "The Houthi-run health ministry said at least 17 people, including children, were killed at the Ahfad Bilal camp. The Houthis blamed a Saudi air strike; Yemen's government blamed a Houthi missile. Neither account was independently verified.",
+    "category": "humanitarian",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "BBC via Yahoo News",
+        "url": "https://www.yahoo.com/news/world/articles/houthis-yemen-government-trade-blame-171155645.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Houthis claim new attacks on Saudi energy sites",
+    "summary": "The group said it had hit the Uthmaniyah gas plant, Aramco facilities in Riyadh and Jazan port. Damage was not confirmed by Saudi authorities in the reports we read.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Türkiye Today",
+        "url": "https://www.turkiyetoday.com/region/houthis-claim-strike-sparks-fire-at-saudi-arabias-uthmaniyah-gas-plant-3235056"
+      },
+      {
+        "publisher": "TASS",
+        "url": "https://tass.com/world/2239399"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Senate panel calls Hegseth to testify on the war",
+    "summary": "Senator Jack Reed, the incoming Democratic chair of the Armed Services Committee, set a hearing with the defense secretary for January 12, the first of three planned that month.",
+    "category": "politics",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Stars and Stripes",
+        "url": "https://www.stripes.com/theaters/us/2026-12-22/senate-hearings-iran-war-23833458.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Brent settles at $93.90",
+    "summary": "Brent rose 3.6 percent to its highest close in nearly three weeks after further attacks on shipping and Houthi claims against Saudi energy sites.",
+    "category": "economy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Investing.com",
+        "url": "https://uk.investing.com/news/commodities-news/oil-steadies-after-3-jump-as-middle-east-attacks-threaten-supplies-5050188"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Trump and Eisenkot meet at Mar-a-Lago",
+    "summary": "Trump said he had \"no immediate plan\" for new action against Iran but would decide if it did not \"virtually surrender.\" Eisenkot rejected regime change as a war aim and announced a joint strategic team on Iran.",
+    "category": "diplomacy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
+      },
+      {
+        "publisher": "CBS News",
+        "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"
+      },
+      {
+        "publisher": "The Defense Post",
+        "url": "https://thedefensepost.com/2026/12/23/eisenkot-regime-change-iran/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Iran says two tankers hit mines in Hormuz",
+    "summary": "The Revolutionary Guard said the ships caught fire north of Khasab and east of the Musandam Peninsula. It did not name them, and the claim was not independently confirmed.",
+    "category": "shipping",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Iran International",
+        "url": "https://www.iranintl.com/en/liveblog/202612223424"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Hezbollah supporters block Beirut roads",
+    "summary": "Protesters closed roads across the capital, including the airport route, in one of the widest actions since anti-government protests began three weeks earlier.",
+    "category": "politics",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "AFP via France 24",
+        "url": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut"
+      },
+      {
+        "publisher": "AP via News4JAX",
+        "url": "https://www.news4jax.com/news/world/2026/12/23/protests-in-beirut-intensify-and-israeli-strikes-kill-3-in-gaza-and-other-mideast-news/"
+      }
+    ]
   }
 ]
