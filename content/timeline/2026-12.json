@@ -691,5 +691,99 @@
         "url": "https://www.news4jax.com/news/world/2026/12/23/protests-in-beirut-intensify-and-israeli-strikes-kill-3-in-gaza-and-other-mideast-news/"
       }
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Drones hit three tankers off Basra",
+    "summary": "Iraq named the ships as the Floria, Wildebeest and Stella. A security source said oil exports were halted that day; the oil ministry said they continued. Iraq did not publicly blame anyone.",
+    "category": "shipping",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss"
+      },
+      {
+        "publisher": "Shafaq News via Hatha Alyoum",
+        "url": "https://en.hathalyoum.net/articles/313021"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "title": "UN mission says repression in Iran has intensified",
+    "summary": "The UN fact-finding mission said the authorities were using the war as a pretext for harsher laws and death sentences. More than 130 people are reportedly on death row over the protests that began in December 2025.",
+    "category": "humanitarian",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "UN News",
+        "url": "https://news.un.org/en/story/2026/12/1169062"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Brent falls back to $90.65",
+    "summary": "Brent settled 3.5 percent lower, giving up most of the previous day's gain, after Trump said he had no immediate plan to strike Iran.",
+    "category": "economy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Angel One",
+        "url": "https://www.angelone.in/news/commodities/crude-oil-prices-holds-amid-middle-east-risks-and-us-stockpiles-december-24-2026"
+      },
+      {
+        "publisher": "CNBC TV18 via TradingView",
+        "url": "https://www.tradingview.com/news/cnbctv:dae5d7e8d094b:0/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Tanker hit off Sohar with multiple casualties",
+    "summary": "UKMTO said an unknown projectile struck a tanker at anchor 22 nautical miles north of the Omani port. Local authorities reported multiple casualties, without a number. A tug was hit in a separate incident near Shinas.",
+    "category": "shipping",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Asharq Al-Awsat",
+        "url": "https://english.aawsat.com/world/5356387-two-tankers-hit-oman-ukmto-says"
+      },
+      {
+        "publisher": "The Siasat Daily",
+        "url": "https://www.siasat.com/2-tankers-hit-by-projectiles-off-oman-multiple-casualties-reported-3607255/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Houthis claim strikes on Riyadh, Yanbu and Shedgum",
+    "summary": "The group said it had hit refineries, a power station and a gas plant; none of this was independently verified. The Saudi-led coalition said it shot down four drones and a ballistic missile, with no injuries from debris.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "The Defense Post",
+        "url": "https://thedefensepost.com/2026/12/24/houthis-strikes-saudi-refineries/"
+      },
+      {
+        "publisher": "The National",
+        "url": "https://www.thenationalnews.com/news/mena/2026/12/24/saudi-defence-minister-visits-china-as-houthi-attacks-intensify/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Hezbollah pauses protests for Christmas",
+    "summary": "The group said it would suspend its anti-government demonstrations on December 24 and 25 and resume them afterward.",
+    "category": "politics",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Reuters via The Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog-december-24-2026/"
+      }
+    ]
   }
 ]
